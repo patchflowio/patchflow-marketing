@@ -3,72 +3,110 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<meta name="theme-color" content="#0c0c0e">
+<meta name="theme-color" content="#fcfaf9">
 <title>PatchFlow — Audio, lighting and video patching for production teams</title>
 <meta name="description" content="Give your crew a shared record of console inputs, DMX addresses and video routes. Plan changes for a service while keeping your normal setup intact.">
 <meta property="og:title" content="PatchFlow — Audio, lighting and video">
 <meta property="og:description" content="Keep the patch your crew uses in sync with the plan for each service.">
-<meta property="og:image" content="https://patchflow.io/audio.jpg">
 <meta property="og:type" content="website">
 <link rel="canonical" href="https://patchflow.io/">
 <link rel="icon" href="/mark.svg">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Geist:wght@400;500;600;700;800;900&family=Geist+Mono:wght@400;500;600&display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Geist:wght@400..900&family=Geist+Mono:wght@400..600&amp;display=swap">
 <link rel="stylesheet" href="/home.css">
+<script src="/product.js" defer></script>
 <script src="/home.js" defer></script>
 </head>
 <body id="top">
 <a class="skip" href="#main">Skip to content</a>
-<header>
+<header class="mast">
 <nav aria-label="Main">
-<a href="#top" class="logo"><img src="/patchflow.svg" alt="PatchFlow" width="150" height="28"></a>
-<div id="links"><a href="#audio">Audio</a><a href="#lighting">Lighting</a><a href="#video">Video</a><a href="https://patchflow.io/help">Help</a></div>
-<a class="login" href="https://app.patchflow.io/login">Log in</a>
-
-<button class="menu" aria-expanded="false" aria-controls="links" aria-label="Menu"><span></span><span></span></button>
+<a href="#top" class="logo"><img src="/patchflow-on-light.svg" alt="PatchFlow" width="166" height="30"></a>
+<div id="links"><a href="#audio">Audio</a><a href="#lighting">Lighting</a><a href="#video">Video</a></div>
+<div class="account"><a href="https://app.patchflow.io/login">Log in</a><a data-access class="access" href="https://patchflow.io/waitlist">Request access</a></div>
+<button type="button" class="menu" aria-controls="links" aria-expanded="false" aria-label="Menu"><span></span><span></span></button>
 </nav>
 </header>
 <main id="main">
-<section class="intro">
-<h1>Which patch sheet<br> is right?</h1>
-<p>The band moved. The spreadsheet didn’t. PatchFlow gives your audio, lighting and video teams one place to check the plan for this service.</p>
-<a class="access" data-access href="https://patchflow.io/waitlist">Request beta access</a>
-</section>
-<section id="audio">
-<img class="photo" src="/audio.jpg" alt="Silver faders on a mixing console" fetchpriority="high">
-<div class="copy">
-<div><h2>Audio</h2><h3>Same mic.<br>Different channels.</h3></div>
-<div><p>Front of house and broadcast can put the same vocal on different faders. In PatchFlow, both channel numbers sit beside the input name. Follow the signal path back to the snake to see where to plug it in.</p>
-<details><summary>How to check a console scene</summary><p>In Audio, open More and choose Import or compare. Select an M32 or X32 scene file and the console it belongs to. If you already have a patch, you can review differences before deciding which changes to keep.</p></details>
-<a class="open" href="https://app.patchflow.io/rig/audio">Open Audio in PatchFlow ↗</a></div>
+<div class="hero">
+<div class="light" aria-hidden="true"></div>
+<div class="headline"><h1>One patch for the whole crew.</h1>
+<p>Plan audio, lighting and video together for every service.</p></div>
+<div class="stage">
+<div class="app" aria-label="Read-only Audio preview" role="region">
+<aside class="rail">
+<img width="142" height="26" src="/patchflow.svg" alt="PatchFlow">
+<div class="site">Auditorium</div>
+<div class="service">New Year’s Eve<small>Thursday, Dec 31</small></div>
+<a href="#audio" class="current"><svg class="ap37" width="22" height="22" viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M19.6 5.4a5.2 5.2 0 0 1 7 7l-3 3-7-7z"></path><path d="m16.6 8.4 7 7L10.4 25.8a2.3 2.3 0 0 1-3.2-.1l-.9-.9a2.3 2.3 0 0 1-.1-3.2z"></path><path d="m6.5 25.5-3 3M13.5 15.5l3 3"></path></svg>Audio</a>
+<a href="#lighting"><svg class="ap37" width="22" height="22" viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="8" y="3" width="16" height="6" rx="2"></rect><path d="M9 9v7a7 7 0 0 0 1 3.4M23 9v7a7 7 0 0 1-1 3.4"></path><path d="M12 13h8l1.5 9h-11z"></path><path d="m10 26-1.5 3M16 26v3M22 26l1.5 3"></path></svg>Lighting</a>
+<a href="#video"><svg class="ap37" width="22" height="22" viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="10" width="17" height="13" rx="2.5"></rect><path d="m20 14.5 7-3.5v11l-7-3.5"></path><path d="M7 10V6.5h7V10M9 27l2.5-4M14 27l-2.5-4"></path></svg>Video</a>
+</aside>
+<div class="inputs">
+<div class="apptitle"><h2>Audio</h2><span>Read-only preview</span></div>
+<div class="tools"><strong>Inputs</strong>
+<button type="button" id="different" aria-controls="patch-table" aria-pressed="false">Show 1 difference</button>
+<label class="find"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="10" cy="10" r="7"/><path d="m15 15 6 6"/></svg><input id="search" type="search" aria-label="Find an input" placeholder="Find an input" autocomplete="off"></label></div>
+<div class="gridview"><div class="ap27"><table id="patch-table" aria-label="Audio inputs for front of house and broadcast" class="ap26"><colgroup><col class="ap0"><col class="ap1"><col class="ap1"><col class="ap2"><col class="ap3"><col class="ap4"></colgroup><thead><tr><th class="ap6"><span class="ap5">Select</span></th><th class="ap7" title="M32">M32</th><th class="ap7" title="X32 (Broadcast)">X32</th><th class="ap8">Input</th><th class="ap8">Mic or DI</th><th class="ap8">Snake</th></tr>
+</thead><tbody><tr class="pf-input-row ap22" data-row-id="1" aria-selected="false"><td class="ap10"><i class="ap9"></i></td><td class="ap13"><span class="ap12"><span class="ap11" title="Kick Out on M32: channel 1">1</span></span></td><td class="ap13"><span class="ap12"><span class="ap11" title="Kick Out on X32 (Broadcast): channel 1">1</span></span></td><td class="ap16"><span class="ap15"><button type="button" class="pf-value ap14" title="Kick Out">Kick Out</button></span></td><td class="ap19" title="SM57"><span class="pf-value ap18"><span class="ap17">SM57</span></span></td><td class="ap21" title="A6"><span class="pf-value ap18"><span class="ap20" aria-hidden="true"></span><span class="ap17">A6</span></span></td></tr>
+<tr class="pf-input-row ap22" data-row-id="2" aria-selected="false"><td class="ap10"><i class="ap9"></i></td><td class="ap13"><span class="ap12"><span class="ap11" title="Kick In on M32: channel 2">2</span></span></td><td class="ap13"><span class="ap12"><span class="ap11" title="Kick In on X32 (Broadcast): channel 30">30</span></span></td><td class="ap16"><span class="ap15"><button type="button" class="pf-value ap14" title="Kick In">Kick In</button></span></td><td class="ap19" title="BL8"><span class="pf-value ap18"><span class="ap17">BL8</span></span></td><td class="ap21" title="A12"><span class="pf-value ap18"><span class="ap20" aria-hidden="true"></span><span class="ap17">A12</span></span></td></tr>
+<tr class="pf-input-row ap22" data-row-id="3" aria-selected="false"><td class="ap10"><i class="ap9"></i></td><td class="ap13"><span class="ap12"><span class="ap11" title="Snare Top on M32: channel 3">3</span></span></td><td class="ap13"><span class="ap12"><span class="ap11" title="Snare Top on X32 (Broadcast): channel 3">3</span></span></td><td class="ap16"><span class="ap15"><button type="button" class="pf-value ap14" title="Snare Top">Snare Top</button></span></td><td class="ap19" title="SM57"><span class="pf-value ap18"><span class="ap17">SM57</span></span></td><td class="ap21" title="A2"><span class="pf-value ap18"><span class="ap20" aria-hidden="true"></span><span class="ap17">A2</span></span></td></tr>
+<tr class="pf-input-row ap22" data-row-id="4" data-state="open" aria-selected="true"><td class="ap10"><i class="ap9"></i></td><td class="ap13"><span class="ap12"><span class="ap11" title="Snare Bottom on M32: channel 4">4</span></span></td><td class="ap13"><span class="ap12"><span class="ap11" title="Snare Bottom on X32 (Broadcast): channel 4">4</span></span></td><td class="ap16"><span class="ap15"><button type="button" class="pf-value ap14" title="Snare Bottom">Snare Bottom</button></span></td><td class="ap19" title="SM57"><span class="pf-value ap18"><span class="ap17">SM57</span></span></td><td class="ap21" title="A3"><span class="pf-value ap18"><span class="ap20" aria-hidden="true"></span><span class="ap17">A3</span></span></td></tr>
+<tr class="pf-input-row ap22" data-row-id="5" aria-selected="false"><td class="ap10"><i class="ap9"></i></td><td class="ap13"><span class="ap12"><span class="ap11" title="Rack Tom on M32: channel 5">5</span></span></td><td class="ap13"><span class="ap12"><span class="ap11" title="Rack Tom on X32 (Broadcast): channel 5">5</span></span></td><td class="ap16"><span class="ap15"><button type="button" class="pf-value ap14" title="Rack Tom">Rack Tom</button></span></td><td class="ap19" title="SM57"><span class="pf-value ap18"><span class="ap17">SM57</span></span></td><td class="ap21" title="A4"><span class="pf-value ap18"><span class="ap20" aria-hidden="true"></span><span class="ap17">A4</span></span></td></tr>
+<tr class="pf-input-row ap22" data-row-id="6" aria-selected="false"><td class="ap10"><i class="ap9"></i></td><td class="ap13"><span class="ap12"><span class="ap11" title="Floor Tom on M32: channel 6">6</span></span></td><td class="ap13"><span class="ap12"><span class="ap11" title="Floor Tom on X32 (Broadcast): channel 6">6</span></span></td><td class="ap16"><span class="ap15"><button type="button" class="pf-value ap14" title="Floor Tom">Floor Tom</button></span></td><td class="ap19" title="SM57"><span class="pf-value ap18"><span class="ap17">SM57</span></span></td><td class="ap21" title="A5"><span class="pf-value ap18"><span class="ap20" aria-hidden="true"></span><span class="ap17">A5</span></span></td></tr>
+<tr class="pf-input-row ap22" data-row-id="7" aria-selected="false"><td class="ap10"><i class="ap9"></i></td><td class="ap13"><span class="ap12"><span class="ap11" title="Overhead L on M32: channel 7">7</span></span></td><td class="ap13"><span class="ap12"><span class="ap11" title="Overhead L on X32 (Broadcast): channel 7">7</span></span></td><td class="ap16"><span class="ap15"><button type="button" class="pf-value ap14" title="Overhead L">Overhead L</button></span></td><td class="ap19" title="SM57"><span class="pf-value ap18"><span class="ap17">SM57</span></span></td><td class="ap21" title="A7"><span class="pf-value ap18"><span class="ap20" aria-hidden="true"></span><span class="ap17">A7</span></span></td></tr>
+<tr class="pf-input-row ap22" data-row-id="8" aria-selected="false"><td class="ap10"><i class="ap9"></i></td><td class="ap13"><span class="ap12"><span class="ap11" title="Overhead R on M32: channel 8">8</span></span></td><td class="ap13"><span class="ap12"><span class="ap11" title="Overhead R on X32 (Broadcast): channel 8">8</span></span></td><td class="ap16"><span class="ap15"><button type="button" class="pf-value ap14" title="Overhead R">Overhead R</button></span></td><td class="ap19" title="SM57"><span class="pf-value ap18"><span class="ap17">SM57</span></span></td><td class="ap21" title="A8"><span class="pf-value ap18"><span class="ap20" aria-hidden="true"></span><span class="ap17">A8</span></span></td></tr>
+<tr class="pf-input-row ap22" data-row-id="9" aria-selected="false"><td class="ap10"><i class="ap23"></i></td><td class="ap13"><span class="ap12"><span class="ap11" title="Bass on M32: channel 9">9</span></span></td><td class="ap13"><span class="ap12"><span class="ap11" title="Bass on X32 (Broadcast): channel 9">9</span></span></td><td class="ap16"><span class="ap15"><button type="button" class="pf-value ap14" title="Bass">Bass</button></span></td><td class="ap19" title="SM57"><span class="pf-value ap18"><span class="ap17">SM57</span></span></td><td class="ap21" title="B1"><span class="pf-value ap18"><span class="ap20" aria-hidden="true"></span><span class="ap17">B1</span></span></td></tr>
+<tr class="pf-input-row ap22" data-row-id="10" aria-selected="false"><td class="ap10"><i class="ap23"></i></td><td class="ap13"><span class="ap12"><span class="ap11" title="Acoustic 1 on M32: channel 10">10</span></span></td><td class="ap13"><span class="ap12"><span class="ap11" title="Acoustic 1 on X32 (Broadcast): channel 10">10</span></span></td><td class="ap16"><span class="ap15"><button type="button" class="pf-value ap14" title="Acoustic 1">Acoustic 1</button></span></td><td class="ap19" title="SM57"><span class="pf-value ap18"><span class="ap17">SM57</span></span></td><td class="ap21" title="B3"><span class="pf-value ap18"><span class="ap20" aria-hidden="true"></span><span class="ap17">B3</span></span></td></tr>
+<tr class="pf-input-row ap22" data-row-id="11" aria-selected="false"><td class="ap10"><i class="ap23"></i></td><td class="ap13"><span class="ap12"><span class="ap11" title="Electric on M32: channel 11">11</span></span></td><td class="ap13"><span class="ap12"><span class="ap11" title="Electric on X32 (Broadcast): channel 11">11</span></span></td><td class="ap16"><span class="ap15"><button type="button" class="pf-value ap14" title="Electric">Electric</button></span></td><td class="ap19" title="SM57"><span class="pf-value ap18"><span class="ap17">SM57</span></span></td><td class="ap21" title="B2"><span class="pf-value ap18"><span class="ap20" aria-hidden="true"></span><span class="ap17">B2</span></span></td></tr>
+<tr class="pf-input-row ap22" data-row-id="12" aria-selected="false"><td class="ap10"><i class="ap23"></i></td><td class="ap13"><span class="ap12"><span class="ap11" title="Violin on M32: channel 12">12</span></span></td><td class="ap13"><span class="ap12"><span class="ap11" title="Violin on X32 (Broadcast): channel 12">12</span></span></td><td class="ap16"><span class="ap15"><button type="button" class="pf-value ap14" title="Violin">Violin</button></span></td><td class="ap19" title="SM57"><span class="pf-value ap18"><span class="ap17">SM57</span></span></td><td class="ap21" title="B5"><span class="pf-value ap18"><span class="ap20" aria-hidden="true"></span><span class="ap17">B5</span></span></td></tr>
+<tr class="pf-input-row ap22" data-row-id="13" aria-selected="false"><td class="ap10"><i class="ap23"></i></td><td class="ap13"><span class="ap12"><span class="ap11" title="Acoustic 2 on M32: channel 13">13</span></span></td><td class="ap13"><span class="ap12"><span class="ap11" title="Acoustic 2 on X32 (Broadcast): channel 13">13</span></span></td><td class="ap16"><span class="ap15"><button type="button" class="pf-value ap14" title="Acoustic 2">Acoustic 2</button></span></td><td class="ap19" title="SM57"><span class="pf-value ap18"><span class="ap17">SM57</span></span></td><td class="ap21" title="C2"><span class="pf-value ap18"><span class="ap20" aria-hidden="true"></span><span class="ap17">C2</span></span></td></tr>
+<tr class="pf-input-row ap22" data-row-id="14" aria-selected="false"><td class="ap10"><i class="ap24"></i></td><td class="ap13"><span class="ap12"><span class="ap11" title="Keys on M32: channel 14">14</span></span></td><td class="ap13"><span class="ap12"><span class="ap11" title="Keys on X32 (Broadcast): channel 14">14</span></span></td><td class="ap16"><span class="ap15"><button type="button" class="pf-value ap14" title="Keys">Keys</button></span></td><td class="ap19" title="SM57"><span class="pf-value ap18"><span class="ap17">SM57</span></span></td><td class="ap21" title="C1"><span class="pf-value ap18"><span class="ap20" aria-hidden="true"></span><span class="ap17">C1</span></span></td></tr>
+<tr class="pf-input-row ap22" data-row-id="15" aria-selected="false"><td class="ap10"><i class="ap24"></i></td><td class="ap13"><span class="ap12"><span class="ap11" title="Tracks on M32: channel 15">15</span></span></td><td class="ap13"><span class="ap12"><span class="ap11" title="Tracks on X32 (Broadcast): channel 15">15</span></span></td><td class="ap16"><span class="ap15"><button type="button" class="pf-value ap14" title="Tracks">Tracks</button></span></td><td class="ap19" title="SM57"><span class="pf-value ap18"><span class="ap17">SM57</span></span></td><td class="ap21" title="C3"><span class="pf-value ap18"><span class="ap20" aria-hidden="true"></span><span class="ap17">C3</span></span></td></tr>
+<tr class="pf-input-row ap22" data-row-id="16" aria-selected="false"><td class="ap10"><i class="ap24"></i></td><td class="ap13"><span class="ap12"><span class="ap11" title="Click on M32: channel 16">16</span></span></td><td class="ap13"><span class="ap12"><span class="ap11" title="Click on X32 (Broadcast): channel 16">16</span></span></td><td class="ap16"><span class="ap15"><button type="button" class="pf-value ap14" title="Click">Click</button></span></td><td class="ap19" title="SM57"><span class="pf-value ap18"><span class="ap17">SM57</span></span></td><td class="ap21" title="C4"><span class="pf-value ap18"><span class="ap20" aria-hidden="true"></span><span class="ap17">C4</span></span></td></tr>
+<tr class="pf-input-row ap22" data-row-id="17" aria-selected="false"><td class="ap10"><i class="ap25"></i></td><td class="ap13"><span class="ap12"><span class="ap11" title="Lead Vocal on M32: channel 17">17</span></span></td><td class="ap13"><span class="ap12"><span class="ap11" title="Lead Vocal on X32 (Broadcast): channel 17">17</span></span></td><td class="ap16"><span class="ap15"><button type="button" class="pf-value ap14" title="Lead Vocal">Lead Vocal</button></span></td><td class="ap19" title="SM57"><span class="pf-value ap18"><span class="ap17">SM57</span></span></td><td class="ap21" title="C5"><span class="pf-value ap18"><span class="ap20" aria-hidden="true"></span><span class="ap17">C5</span></span></td></tr>
+</tbody></table></div><p id="no-match" hidden>No matching inputs. <button id="clear">Clear filters</button></p></div>
 </div>
-</section>
-<section id="lighting">
-<img class="photo" src="/lighting.jpg" alt="Close view of a moving light’s lens" loading="lazy">
-<div class="copy">
-<div><h2>Lighting</h2><h3>Catch the overlap<br> before focus.</h3></div>
-<div><p>Two fixtures can start at different addresses and still use the same DMX channels. PatchFlow checks the full channel range of each fixture and shows where they overlap.</p>
-<details><summary>How to find an address conflict</summary><p>Open Universes in Lighting. On a larger rig, start with the overview and choose a universe with a conflict. Check the fixtures in the flagged range against their modes and starting addresses. Fixtures of the same type intentionally paired at the same address can share a range.</p></details>
-<a class="open" href="https://app.patchflow.io/rig/lighting">Open Lighting in PatchFlow ↗</a></div>
+<div class="inspector" id="details" aria-live="polite" aria-atomic="true"><header class="ap33"><div class="ap32"><div class="ap31"><h2 class="ap28">Snare Bottom</h2><p class="ap30"><span class="ap29" aria-hidden="true"></span>SM57, A3</p></div></div></header><div class="facts"><section class="ap46"><div class="ap35"><h3 class="ap34">Signal path</h3></div><ol class="ap45"><li class="ap42"><span class="ap36" aria-hidden="true"></span><span class="ap38" aria-hidden="true"><svg class="ap37" width="24" height="24" viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M19.6 5.4a5.2 5.2 0 0 1 7 7l-3 3-7-7z"></path><path d="m16.6 8.4 7 7L10.4 25.8a2.3 2.3 0 0 1-3.2-.1l-.9-.9a2.3 2.3 0 0 1-.1-3.2z"></path><path d="m6.5 25.5-3 3M13.5 15.5l3 3"></path></svg></span><span class="ap41"><span class="ap39">Snare Bottom</span><span class="ap40">SM57</span></span></li><li class="ap42"><span class="ap36" aria-hidden="true"></span><span class="ap38" aria-hidden="true"><svg class="ap37" width="24" height="24" viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="19" height="14" rx="2.5"></rect><circle cx="8" cy="9.6" r="1.5"></circle><circle cx="12.5" cy="9.6" r="1.5"></circle><circle cx="17" cy="9.6" r="1.5"></circle><circle cx="8" cy="14.4" r="1.5"></circle><circle cx="12.5" cy="14.4" r="1.5"></circle><circle cx="17" cy="14.4" r="1.5"></circle><path d="M12.5 19v3.5a4.5 4.5 0 0 0 4.5 4.5h5M22 27l5-4M22 27h6M22 27l5 3.4"></path></svg></span><span class="ap41"><span class="ap39">Snake A</span><span class="ap40">Input 3</span></span></li><li class="ap44"><span class="ap43" aria-hidden="true"><svg class="ap37" width="24" height="24" viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 9.5 7 5h18l2 4.5M3.5 26 5 9.5h22L28.5 26z"></path><path d="M10 13v9M16 13v9M22 13v9"></path><path d="M8.2 19h3.6M14.2 15.5h3.6M20.2 20.5h3.6" stroke-width="2.6"></path></svg></span><span class="ap41"><span class="ap39">M32</span><span class="ap40">Ch 4</span></span></li></ol></section><section class="ap51"><div class="ap50"><h3 class="ap34">Consoles</h3></div><ul class="ap45"><li class="ap49"><span class="ap41"><span class="ap47">M32</span></span><span class="ap48">Ch 4</span></li><li class="ap49"><span class="ap41"><span class="ap47">X32 (Broadcast)</span></span><span class="ap48">Ch 4</span></li></ul></section></div></div>
 </div>
-</section>
-<section id="video">
-<img class="photo" src="/video.jpg" alt="Coaxial video cable and BNC connections" loading="lazy">
-<div class="copy">
-<div><h2>Video</h2><h3>What’s feeding<br> that screen?</h3></div>
-<div><p>Start with the screen that’s showing the wrong picture. Look up its assigned source and follow the route back through the router. Now you know which ports to check in the rack.</p>
-<details><summary>How to trace a video route</summary><p>In Video, find the screen under Destinations. Check its router output and the source assigned to it, then use Routing to see which input feeds that output. PatchFlow shows your documented connections. It doesn’t query or switch the hardware.</p></details>
-<a class="open" href="https://app.patchflow.io/rig/video">Open Video in PatchFlow ↗</a></div>
 </div>
+<p class="caption">Select an input to see its signal path and console assignments.</p>
+</div>
+<section id="audio" class="feature">
+<div class="words"><h2>Audio</h2><h3>Same mic.<br>Different channels.</h3>
+<p>In the patch above, Kick In lands on channel 2 at front of house and channel 30 on broadcast. Both engineers can check their channel against the same stage jack.</p>
+<button class="action" id="reveal">Show Kick In in the patch <span>↑</span></button></div>
+<div class="slab compare">
+<div class="slabhead"><svg class="ap37" width="22" height="22" viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M19.6 5.4a5.2 5.2 0 0 1 7 7l-3 3-7-7z"></path><path d="m16.6 8.4 7 7L10.4 25.8a2.3 2.3 0 0 1-3.2-.1l-.9-.9a2.3 2.3 0 0 1-.1-3.2z"></path><path d="m6.5 25.5-3 3M13.5 15.5l3 3"></path></svg>Kick In <span>BL8</span></div>
+<div class="split"><div><span>M32</span><strong>02</strong>Front of house</div><div><span>X32</span><strong>30</strong>Broadcast</div></div>
+<div class="connect"><svg class="ap37" width="22" height="22" viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="4.5" y="6" width="23" height="20" rx="2"></rect><path d="M1.8 6v20M30.2 6v20M4.5 16h23"></path><circle cx="9" cy="11" r="1.5"></circle><circle cx="14" cy="11" r="1.5"></circle><circle cx="18.6" cy="11" r="1.5"></circle><circle cx="23.2" cy="11" r="1.5"></circle><circle cx="9" cy="21" r="1.5"></circle><circle cx="14" cy="21" r="1.5"></circle><circle cx="18.6" cy="21" r="1.5"></circle><circle cx="23.2" cy="21" r="1.5"></circle></svg>Snake A · Input 12</div>
+</div></section>
+<section id="lighting" class="feature">
+<div class="words"><h2>Lighting</h2><h3>Will it fit?</h3>
+<p>Change a fixture’s mode and its footprint changes, too. PatchFlow checks the full DMX range and flags overlaps. Change the count or channel width to see where the next universe starts.</p>
+<a class="action" href="https://app.patchflow.io/rig/lighting">Open Lighting <span>↗</span></a></div>
+<div class="slab dmx">
+<div class="slabhead"><svg class="ap37" width="22" height="22" viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="8" y="3" width="16" height="6" rx="2"></rect><path d="M9 9v7a7 7 0 0 0 1 3.4M23 9v7a7 7 0 0 1-1 3.4"></path><path d="M12 13h8l1.5 9h-11z"></path><path d="m10 26-1.5 3M16 26v3M22 26l1.5 3"></path></svg>DMX addresses</div>
+<div class="settings">
+<label>Fixtures<select id="count"><option>2</option><option>4</option><option>6</option><option selected>8</option><option>12</option><option>16</option><option>24</option><option>32</option></select></label>
+<label>Channels each<select id="size"><option>1</option><option>3</option><option>4</option><option>6</option><option>8</option><option>12</option><option selected>16</option><option>18</option><option>24</option><option>32</option><option>48</option><option>64</option><option>72</option></select></label>
+<label>Start address<input type="number" min="1" max="512" value="401" id="start"></label></div>
+<div id="map" aria-live="polite"></div></div></section>
+<section id="video" class="feature">
+<div class="words"><h2>Video</h2><h3>What feeds<br>that screen?</h3>
+<p>Follow a destination back through the router to its source. Start by looking up a device in PatchFlow’s library to see the outputs you can connect.</p>
+<a class="action" href="https://app.patchflow.io/rig/video">Open Video <span>↗</span></a></div>
+<div class="slab video">
+<div class="slabhead"><svg class="ap37" width="22" height="22" viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="10" width="17" height="13" rx="2.5"></rect><path d="m20 14.5 7-3.5v11l-7-3.5"></path><path d="M7 10V6.5h7V10M9 27l2.5-4M14 27l-2.5-4"></path></svg>Device library</div>
+<label><span class="sr">Choose a device</span><select id="device"></select></label>
+<div id="ports" aria-live="polite"></div></div>
 </section>
-<section class="closing" id="how-it-works">
-<h2>Just for this Sunday.</h2>
-<p>Start a service from your normal setup. Make the changes there, and next week’s crew can still start with the room as it usually runs.</p>
-<a class="access" data-access href="https://patchflow.io/waitlist">Request beta access</a>
-<a class="return" href="https://app.patchflow.io/login">Log in</a>
-</section>
+<section class="end" id="how-it-works">
+<h2>Just for this service.</h2>
+<p>Start with your normal setup. Change the patch for Sunday and keep the original ready for next week.</p>
+<div class="account"><a data-access class="access" href="https://patchflow.io/waitlist">Request access</a><a href="https://app.patchflow.io/login">Log in</a></div></section>
 </main>
-<footer class="wrap"><a class="logo" href="#top"><img src="/patchflow.svg" alt="PatchFlow" width="136" height="25"></a><a href="https://patchflow.io/help">Help</a><a href="mailto:hello@patchflow.io">Contact</a><a href="https://app.patchflow.io/privacy">Privacy</a><a href="https://app.patchflow.io/terms">Terms</a><a href="https://app.patchflow.io/login">Log in</a></footer>
+<footer class="wrap"><a class="logo" href="#top"><img src="/patchflow-on-light.svg" alt="PatchFlow" width="136" height="25"></a><a href="https://patchflow.io/help">Help</a><a href="mailto:hello@patchflow.io">Contact</a><a href="https://app.patchflow.io/privacy">Privacy</a><a href="https://app.patchflow.io/terms">Terms</a><a href="https://app.patchflow.io/login">Log in</a></footer>
 </body>
 </html>
