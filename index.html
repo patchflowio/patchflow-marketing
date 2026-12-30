@@ -4,10 +4,11 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="theme-color" content="#0c0c0e">
-<title>PatchFlow — Patch sheets, stage plots and show changes</title>
-<meta name="description" content="Document audio, lighting, video, stage and network setups. Plan each show from your normal rig and share exactly what changed with your crew.">
-<meta property="og:title" content="PatchFlow — Production planning for churches">
-<meta property="og:description" content="Interactive stage plots, patch sheets and a record of what changed for each show.">
+<title>PatchFlow — Audio, lighting and video patching for production teams</title>
+<meta name="description" content="Give your crew a shared record of console inputs, DMX addresses and video routes. Plan changes for a service while keeping your normal setup intact.">
+<meta property="og:title" content="PatchFlow — Audio, lighting and video">
+<meta property="og:description" content="Keep the patch your crew uses in sync with the plan for each service.">
+<meta property="og:image" content="https://patchflow.io/audio.jpg">
 <meta property="og:type" content="website">
 <link rel="canonical" href="https://patchflow.io/">
 <link rel="icon" href="/mark.svg">
@@ -22,71 +23,50 @@
 <header>
 <nav aria-label="Main">
 <a href="#top" class="logo"><img src="/patchflow.svg" alt="PatchFlow" width="150" height="28"></a>
-<div id="links"><a href="#workspace">Interactive demo</a><a href="#questions">FAQ</a><a href="https://patchflow.io/help">Help</a></div>
+<div id="links"><a href="#audio">Audio</a><a href="#lighting">Lighting</a><a href="#video">Video</a><a href="https://patchflow.io/help">Help</a></div>
 <a class="login" href="https://app.patchflow.io/login">Log in</a>
 
 <button class="menu" aria-expanded="false" aria-controls="links" aria-label="Menu"><span></span><span></span></button>
 </nav>
 </header>
 <main id="main">
-<section class="cover" id="how-it-works">
-<div class="wrap opening">
-<div class="intro">
-<h1>What changed<br> for Sunday?</h1>
-<p>PatchFlow gives your crew a patch sheet and stage plot for each service. Move the lead vocal to C04 this Sunday and keep B04 in your usual setup.</p>
-<div class="actions"><a class="button" data-access href="https://patchflow.io/waitlist">Request beta access</a><a href="#workspace">Try the demo ↓</a></div>
-</div>
-<div class="print">
-<div class="paper">
-<div class="sheetTitle">Sunday Gathering <small>REV 02</small></div>
-<div class="spec">MAIN AUDITORIUM <span>32′ × 20′</span></div>
-<svg viewBox="0 0 460 180" role="img" aria-label="Stage plan with keys, bass and drums upstage, two guitars and lead vocal downstage">
-<defs>
-<pattern id="grid" width="12" height="12" patternUnits="userSpaceOnUse"><path d="M0 12V0H12" fill="none" stroke="#15171b" stroke-opacity=".2"/></pattern>
-<pattern id="keys" width="5" height="25" patternUnits="userSpaceOnUse"><path d="M0 0V25" stroke="black"/><path d="M0 0V13" stroke="black" stroke-width="3"/></pattern>
-<g id="amp"><rect x="-22" y="-10" width="44" height="20" rx="2"/><path d="M-22 6H22M-10 -4H10M-10 -2H10"/></g>
-<g id="mic"><circle r="9"/><circle r="3" fill="currentColor"/><path d="M0 0L-12 -14l-2 2 6 6" stroke-width="2"/></g>
-</defs>
-<g fill="none" stroke="currentColor" stroke-width="1.4">
-<path d="M20 9H440V123L405 158H55L20 123Z" fill="url(#grid)"/>
-<path d="M230 0V177" stroke-dasharray="6 4" stroke-width=".6"/>
-<g fill="#f9f8f2">
-<g transform="translate(87 48) rotate(12)"><rect x="-44" y="-16" width="88" height="32"/><rect x="-40" y="-10" width="80" height="24" fill="url(#keys)"/></g>
-<use href="#amp" x="225" y="39"/>
-<g transform="translate(356 44)"><rect x="-54" y="-33" width="108" height="82"/><circle r="14" cy="-13"/><rect x="-15" width="30" height="27"/><circle r="12" cx="-21" cy="2"/><circle r="15" cx="24" cy="5"/><circle r="10" cx="-7" cy="10"/><circle r="10" cx="11" cy="10"/><circle r="14" cx="-35" cy="18"/><circle r="3" cx="-35" cy="18"/><circle r="16" cx="33" cy="23"/><circle r="3" cx="33" cy="23"/></g>
-<use href="#amp" x="118" y="109"/><use href="#mic" x="230" y="118"/><use href="#mic" x="335" y="130"/>
-</g></g>
-<g text-anchor="middle" fill="currentColor" font-size="12" font-weight="700"><text x="83" y="85">Keys</text><text x="225" y="66">Bass</text><text x="355" y="108">Drums</text><text x="118" y="138">Electric</text><text x="230" y="146">Lead vocal</text><text x="335" y="152">Acoustic</text></g>
-</svg>
-<div class="sheetRow"><span>CH</span>INPUT<span>MIC / DI</span><span>JACK</span></div>
-<div class="sheetRow"><span>11</span>Acoustic<span>DI</span><span>B 03</span></div>
-<div class="sheetRow"><span>12–13</span>Keys<span>Stereo DI</span><span>C 01–02</span></div>
-<div class="sheetRow"><span>14</span>Lead vocal<span>SM58</span><span id="lead" aria-live="polite">C 04</span></div>
-<div class="sheetRow"><span>15</span>Vocal 2<span>SM58</span><span>B 05</span></div>
-</div>
-<div class="seg" role="group" aria-label="Compare patch sheets"><button aria-pressed="false">Normal setup</button><button aria-pressed="true">Sunday</button></div>
-</div>
+<section class="intro">
+<h1>Which patch sheet<br> is right?</h1>
+<p>The band moved. The spreadsheet didn’t. PatchFlow gives your audio, lighting and video teams one place to check the plan for this service.</p>
+<a class="access" data-access href="https://patchflow.io/waitlist">Request beta access</a>
+</section>
+<section id="audio">
+<img class="photo" src="/audio.jpg" alt="Silver faders on a mixing console" fetchpriority="high">
+<div class="copy">
+<div><h2>Audio</h2><h3>Same mic.<br>Different channels.</h3></div>
+<div><p>Front of house and broadcast can put the same vocal on different faders. In PatchFlow, both channel numbers sit beside the input name. Follow the signal path back to the snake to see where to plug it in.</p>
+<details><summary>How to check a console scene</summary><p>In Audio, open More and choose Import or compare. Select an M32 or X32 scene file and the console it belongs to. If you already have a patch, you can review differences before deciding which changes to keep.</p></details>
+<a class="open" href="https://app.patchflow.io/rig/audio">Open Audio in PatchFlow ↗</a></div>
 </div>
 </section>
-<section id="workspace" class="workspace">
-<h2>Follow the lead vocal.</h2>
-<p>Start at channel 14. Select Stage to see where the mic goes, or pick another department to explore the room.</p>
-<div class="switch" role="group" aria-label="Explore disciplines"></div>
-<div class="console">
-<div class="bar"><span class="room"><img src="/mark.svg" width="22" height="22" alt=""> Main Auditorium</span><span class="divider"></span><span class="event">Normal setup</span><span class="demo">Interactive demo</span></div>
-<div id="display"></div>
-<noscript><p>Open this demo with JavaScript enabled to explore a sample patch, stage plot, lighting rig, video workflow and network.</p></noscript>
+<section id="lighting">
+<img class="photo" src="/lighting.jpg" alt="Close view of a moving light’s lens" loading="lazy">
+<div class="copy">
+<div><h2>Lighting</h2><h3>Catch the overlap<br> before focus.</h3></div>
+<div><p>Two fixtures can start at different addresses and still use the same DMX channels. PatchFlow checks the full channel range of each fixture and shows where they overlap.</p>
+<details><summary>How to find an address conflict</summary><p>Open Universes in Lighting. On a larger rig, start with the overview and choose a universe with a conflict. Check the fixtures in the flagged range against their modes and starting addresses. Fixtures of the same type intentionally paired at the same address can share a range.</p></details>
+<a class="open" href="https://app.patchflow.io/rig/lighting">Open Lighting in PatchFlow ↗</a></div>
 </div>
 </section>
-<section class="wrap faq" id="questions">
-<div><h2>Questions</h2><a class="help" href="https://patchflow.io/help">Visit the help center ↗</a></div>
-<div>
-<details open><summary>Who is PatchFlow for?</summary><p>Church production teams, venue crews, and touring bands. If one person sets up the stage and someone else runs the console, PatchFlow gives both people the same patch information.</p></details>
-<details><summary>Do I need to document the whole room?</summary><p>Start with your inputs and the places they plug in. Add stage positions, lighting, video, and network details as you need them.</p></details>
-<details><summary>Can front of house and broadcast use different channels?</summary><p>Yes. Assign the same source to different console channels. Compare the two patches and filter down to the differences.</p></details>
-<details><summary>Does this control my gear?</summary><p>PatchFlow documents your setup. Changing a channel assignment here updates the plan. Your crew still makes the physical connection and patches the console.</p></details>
-<details><summary>Can I take a copy to the stage?</summary><p>Export the stage plot as a PNG or copy the patch sheet from Connections to include in your crew notes.</p></details>
+<section id="video">
+<img class="photo" src="/video.jpg" alt="Coaxial video cable and BNC connections" loading="lazy">
+<div class="copy">
+<div><h2>Video</h2><h3>What’s feeding<br> that screen?</h3></div>
+<div><p>Start with the screen that’s showing the wrong picture. Look up its assigned source and follow the route back through the router. Now you know which ports to check in the rack.</p>
+<details><summary>How to trace a video route</summary><p>In Video, find the screen under Destinations. Check its router output and the source assigned to it, then use Routing to see which input feeds that output. PatchFlow shows your documented connections. It doesn’t query or switch the hardware.</p></details>
+<a class="open" href="https://app.patchflow.io/rig/video">Open Video in PatchFlow ↗</a></div>
 </div>
+</section>
+<section class="closing" id="how-it-works">
+<h2>Just for this Sunday.</h2>
+<p>Start a service from your normal setup. Make the changes there, and next week’s crew can still start with the room as it usually runs.</p>
+<a class="access" data-access href="https://patchflow.io/waitlist">Request beta access</a>
+<a class="return" href="https://app.patchflow.io/login">Log in</a>
 </section>
 </main>
 <footer class="wrap"><a class="logo" href="#top"><img src="/patchflow.svg" alt="PatchFlow" width="136" height="25"></a><a href="https://patchflow.io/help">Help</a><a href="mailto:hello@patchflow.io">Contact</a><a href="https://app.patchflow.io/privacy">Privacy</a><a href="https://app.patchflow.io/terms">Terms</a><a href="https://app.patchflow.io/login">Log in</a></footer>
