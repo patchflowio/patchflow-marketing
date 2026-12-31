@@ -76,7 +76,7 @@
 .help-article p{font-size:15px;line-height:1.65;color:var(--text-secondary);margin:0;flex:1}
 .read-more{align-self:flex-start;font-size:14px;font-weight:600;color:var(--accent-bright)}.read-more:hover{color:white}
 .help-article.contact-card{background:var(--surface2)}
-[data-section=getting-started]{--disc:var(--accent2)}[data-section=services]{--disc:var(--green2)}[data-section=audio]{--disc:var(--audio)}[data-section=lighting]{--disc:var(--lighting)}[data-section=stage]{--disc:var(--video)}[data-section=network]{--disc:var(--teal)}[data-section=equipment]{--disc:var(--amber)}[data-section=account]{--disc:var(--text-secondary)}
+[data-section=getting-started]{--disc:var(--accent2)}[data-section=services]{--disc:var(--green2)}[data-section=audio]{--disc:var(--audio)}[data-section=lighting]{--disc:var(--lighting)}[data-section=video]{--disc:var(--video)}[data-section=stage]{--disc:var(--video)}[data-section=racks]{--disc:var(--text-secondary)}[data-section=inventory]{--disc:var(--text-secondary)}[data-section=network]{--disc:var(--teal)}[data-section=equipment]{--disc:var(--amber)}[data-section=account]{--disc:var(--text-secondary)}
 
 /* No results */
 .no-results{text-align:center;padding:24px 0 120px}
@@ -109,7 +109,7 @@ body:has(.guide:target) :is(.help-hero,.help-content,.no-results){display:none}
 .guide .table{margin:0 0 20px;overflow-x:auto}.guide table{width:100%;border-collapse:collapse;font-size:15px;line-height:1.4}
 .guide :is(th,td){padding:12px 14px 12px 0;border-bottom:1px solid var(--border);text-align:left;font-weight:400}.guide thead th{color:var(--muted)}.guide tbody th{color:var(--text-bright);font-weight:500}
 .guide footer{margin-top:56px;padding-top:8px;border-top:1px solid var(--border)}.guide footer h2{margin-top:28px}.guide footer p{margin:24px 0 0}
-.guide[data-section]{--disc:var(--accent2)}.guide[data-section=services]{--disc:var(--green2)}.guide[data-section=lighting]{--disc:var(--lighting)}.guide[data-section=stage]{--disc:var(--video)}.guide[data-section=network]{--disc:var(--teal)}.guide[data-section=equipment]{--disc:var(--amber)}.guide[data-section=account]{--disc:var(--text-secondary)}
+.guide[data-section]{--disc:var(--accent2)}.guide[data-section=services]{--disc:var(--green2)}.guide[data-section=lighting]{--disc:var(--lighting)}.guide[data-section=video]{--disc:var(--video)}.guide[data-section=racks]{--disc:var(--text-secondary)}.guide[data-section=inventory]{--disc:var(--text-secondary)}.guide[data-section=stage]{--disc:var(--video)}.guide[data-section=network]{--disc:var(--teal)}.guide[data-section=equipment]{--disc:var(--amber)}.guide[data-section=account]{--disc:var(--text-secondary)}
 @media(max-width:640px){.guide{padding:28px 0 72px}.guide .lede{font-size:18px}.guide h2{margin-top:36px}.guide table{font-size:14px}.guide :is(th,td){padding-right:12px}}
 
 /* Footer */
@@ -217,6 +217,24 @@ body:has(.guide:target) :is(.help-hero,.help-content,.no-results){display:none}
     </div>
   </section>
 
+  <section class="help-section" data-section="video" id="video">
+    <h2>Video</h2>
+    <div class="article-grid">
+      <a class="help-article" href="#setting-up-your-video" data-title="Setting up your video" data-tags="video setup cameras router switcher" data-content="devices sources destinations screens projector stream">
+        <h3>Setting up your video</h3>
+        <p>How to add your cameras, router, switcher and screens.</p>
+      </a>
+      <a class="help-article" href="#the-video-signal-map" data-title="The video signal map" data-tags="video signal map cables patch" data-content="sockets plug unplug converter path undo">
+        <h3>The video signal map</h3>
+        <p>See every cable, and patch right on the map.</p>
+      </a>
+      <a class="help-article" href="#routing-video" data-title="Routing video" data-tags="video routing router crosspoint" data-content="output showing screens stream service">
+        <h3>Routing video</h3>
+        <p>Choose what each screen, stream and recorder shows.</p>
+      </a>
+    </div>
+  </section>
+
   <section class="help-section" data-section="stage" id="stage">
     <h2>Stage</h2>
     <div class="article-grid">
@@ -241,6 +259,42 @@ body:has(.guide:target) :is(.help-hero,.help-content,.no-results){display:none}
       <a class="help-article" href="#adding-devices-to-your-network" data-title="Adding devices to your network" data-tags="network devices add" data-content="manual producer computers network switches">
         <h3>Adding devices to your network</h3>
         <p>How to add computers, switches and anything else with an address.</p>
+      </a>
+    </div>
+  </section>
+
+  <section class="help-section" data-section="racks" id="racks">
+    <h2>Racks</h2>
+    <div class="article-grid">
+      <a class="help-article" href="#building-a-rack" data-title="Building a rack" data-tags="racks spaces units layout" data-content="shelf drawer blank vent panel mini print">
+        <h3>Building a rack</h3>
+        <p>Lay out each rack at its real size, front and back.</p>
+      </a>
+      <a class="help-article" href="#power-and-network-in-a-rack" data-title="Power and network connections" data-tags="racks power network switch outlets ports" data-content="patch panel plug unplug cables">
+        <h3>Power and network connections</h3>
+        <p>Record what’s plugged into each outlet and switch port.</p>
+      </a>
+      <a class="help-article" href="#what-goes-down-if-something-fails" data-title="What goes down if something fails" data-tags="racks failure power outage troubleshooting" data-content="goes down loses power network feed quiet">
+        <h3>What goes down if something fails</h3>
+        <p>Pick a power strip or switch and see what it takes with it.</p>
+      </a>
+    </div>
+  </section>
+
+  <section class="help-section" data-section="inventory" id="inventory">
+    <h2>Inventory</h2>
+    <div class="article-grid">
+      <a class="help-article" href="#adding-gear-to-inventory" data-title="Adding gear to Inventory" data-tags="inventory add import gear" data-content="count own spare code serial number price csv">
+        <h3>Adding gear to Inventory</h3>
+        <p>Type a list, import one, or let your patch fill it in.</p>
+      </a>
+      <a class="help-article" href="#where-gear-is-kept" data-title="Where gear is kept" data-tags="inventory storage places bins shelves" data-content="closet label qr code find">
+        <h3>Where gear is kept</h3>
+        <p>Name your closets, shelves and bins so anyone can find things.</p>
+      </a>
+      <a class="help-article" href="#taking-gear-out-and-back" data-title="Taking gear out and back" data-tags="inventory going out scan" data-content="checkout borrow return lost short show">
+        <h3>Taking gear out and back</h3>
+        <p>List what a service needs, take it out, and see what hasn’t come back.</p>
       </a>
     </div>
   </section>
@@ -625,6 +679,84 @@ body:has(.guide:target) :is(.help-hero,.help-content,.no-results){display:none}
 <footer><h2>Read next</h2><ul><li><a href="#setting-up-your-lighting-patch">Setting up your lighting patch</a></li></ul><p>Still stuck? Email <a href="mailto:hello@patchflow.io">hello@patchflow.io</a> and a person will help.</p></footer>
 </article>
 
+<article class="guide" id="setting-up-your-video" data-section="video" aria-labelledby="setting-up-your-video-title">
+<nav class="crumbs" aria-label="Where you are"><a href="#top">Help</a><a href="#video">Video</a></nav>
+<h1 id="setting-up-your-video-title" tabindex="-1">Setting up your video</h1>
+<p class="lede">Add your gear, say what plugs into what, and PatchFlow works out where every picture goes.</p>
+<h2>Start with a few questions</h2>
+<ol>
+<li>Open <b>Video</b> in a room that has none yet.</li>
+<li>Choose <b>Walk me through it</b> and pick the kind of system that’s closest to yours.</li>
+<li>Find your switcher and router, and check how many inputs and outputs each one has.</li>
+</ol>
+<p>Would you rather do it yourself? Choose <b>Add devices by hand</b>.</p>
+<h2>Add the rest of your gear</h2>
+<ol>
+<li>Open the <b>Devices</b> tab. In your normal setup, choose <b>Locked. Edit</b> first.</li>
+<li>Choose <b>Add device</b> and add each camera, computer, screen, recorder and streaming box.</li>
+<li>Open a device and choose <b>Plug in</b> beside a port to say what’s on the other end.</li>
+</ol>
+<h2>Sources and destinations</h2>
+<ul>
+<li><b>Sources</b> are pictures coming in, like a camera or a graphics computer.</li>
+<li><b>Destinations</b> are where pictures go, like the main screens, the stream or a recorder.</li>
+</ul>
+<p>Once your cables are in, PatchFlow can fill these in for you. Look for <b>found in your cabling</b> under the page title, check the list, and add them.</p>
+<h2>Change one service</h2>
+<p>Open Video from inside a service to change it for that service only. Your normal setup stays as it was.</p>
+<footer><h2>Read next</h2><ul><li><a href="#the-video-signal-map">The video signal map</a></li><li><a href="#routing-video">Routing video</a></li><li><a href="#understanding-change-tracking">Understanding change tracking</a></li></ul><p>Still stuck? Email <a href="mailto:hello@patchflow.io">hello@patchflow.io</a> and a person will help.</p></footer>
+</article>
+
+<article class="guide" id="the-video-signal-map" data-section="video" aria-labelledby="the-video-signal-map-title">
+<nav class="crumbs" aria-label="Where you are"><a href="#top">Help</a><a href="#video">Video</a></nav>
+<h1 id="the-video-signal-map-title" tabindex="-1">The video signal map</h1>
+<p class="lede">The map shows every video device and the cables between them. You can plug things in right on it.</p>
+<img class="shot" src="/img/video.webp" alt="The Signal map tab on the Video page" width="1920" height="1200" loading="lazy">
+<h2>Plug something in</h2>
+<ol>
+<li>On a computer, open <b>Video</b> and the <b>Signal map</b> tab. In your normal setup, choose <b>Locked. Edit</b> first.</li>
+<li>Drag from one socket to another. Or click a socket, choose <b>Plug it in</b>, and click where it goes.</li>
+<li>If the two sockets are different kinds, like SDI and HDMI, PatchFlow offers to add a converter.</li>
+</ol>
+<h2>Change or remove a cable</h2>
+<ul>
+<li>Click a socket to see what’s on it. You can move the cable or unplug it from there.</li>
+<li>Click a cable or a box and press Delete to take it off.</li>
+<li>Changed your mind? Undo and redo are at the bottom of the map. Ctrl Z works too, or ⌘Z on a Mac.</li>
+</ul>
+<h2>Follow one picture</h2>
+<p>Click a box, then choose <b>Show only its path</b> or press F. Everything that isn’t part of that path is hidden until you go back.</p>
+<h2>Keep it tidy</h2>
+<ul>
+<li>Drag boxes where you want them, or choose <b>Arrange</b> to put them in order.</li>
+<li>Use <b>Find a device</b> to jump to one.</li>
+<li><b>Show</b> has more to turn on or off, like open sockets and a small map in the corner.</li>
+</ul>
+<p>The map needs a bigger screen than a phone. On a phone, open any source or destination to follow its whole path.</p>
+<footer><h2>Read next</h2><ul><li><a href="#setting-up-your-video">Setting up your video</a></li><li><a href="#routing-video">Routing video</a></li></ul><p>Still stuck? Email <a href="mailto:hello@patchflow.io">hello@patchflow.io</a> and a person will help.</p></footer>
+</article>
+
+<article class="guide" id="routing-video" data-section="video" aria-labelledby="routing-video-title">
+<nav class="crumbs" aria-label="Where you are"><a href="#top">Help</a><a href="#video">Video</a></nav>
+<h1 id="routing-video-title" tabindex="-1">Routing video</h1>
+<p class="lede">If you have a router, the Routing tab shows what it’s sending where.</p>
+<h2>Send a source somewhere</h2>
+<ol>
+<li>Open <b>Video</b> and the <b>Routing</b> tab. In your normal setup, choose <b>Locked. Edit</b> first.</li>
+<li>Find the source down the side and the destination across the top.</li>
+<li>Click where they meet. Click it again to clear it.</li>
+</ol>
+<p>On a phone, you get a list of outputs instead. Pick what each one shows.</p>
+<h2>Do it from the list</h2>
+<p>In the <b>Destinations</b> tab, change <b>Showing</b> to the name of another source.</p>
+<h2>Route one service differently</h2>
+<p>Open Video from inside the service first. What you change there stays in that service, and shows up in its list of changes.</p>
+<p class="tip"><b>This is a plan, not a remote control.</b> PatchFlow keeps track of what your router should be doing. It doesn’t switch the router itself.</p>
+<h2>No router?</h2>
+<p>Then there’s nothing to route. Your pictures go straight from one device to the next, and the cables on the signal map say it all.</p>
+<footer><h2>Read next</h2><ul><li><a href="#the-video-signal-map">The video signal map</a></li><li><a href="#understanding-change-tracking">Understanding change tracking</a></li></ul><p>Still stuck? Email <a href="mailto:hello@patchflow.io">hello@patchflow.io</a> and a person will help.</p></footer>
+</article>
+
 <article class="guide" id="setting-up-your-stage-layout" data-section="stage" aria-labelledby="setting-up-your-stage-layout-title">
 <nav class="crumbs" aria-label="Where you are"><a href="#top">Help</a><a href="#stage">Stage</a></nav>
 <h1 id="setting-up-your-stage-layout-title" tabindex="-1">Setting up your stage layout</h1>
@@ -722,6 +854,152 @@ body:has(.guide:target) :is(.help-hero,.help-content,.no-results){display:none}
 <p>Say how many ports a switch has and you can record what’s plugged into each one. If it has no address, choose <b>None, unmanaged</b>.</p>
 <p>A new console, camera or lighting node goes on its own page as well, so you’ll find it in Audio, Video or Lighting too.</p>
 <footer><h2>Read next</h2><ul><li><a href="#the-network-reference-page">The network reference page</a></li></ul><p>Still stuck? Email <a href="mailto:hello@patchflow.io">hello@patchflow.io</a> and a person will help.</p></footer>
+</article>
+
+<article class="guide" id="building-a-rack" data-section="racks" aria-labelledby="building-a-rack-title">
+<nav class="crumbs" aria-label="Where you are"><a href="#top">Help</a><a href="#racks">Racks</a></nav>
+<h1 id="building-a-rack-title" tabindex="-1">Building a rack</h1>
+<p class="lede">Draw each rack at its real size and drag in the gear you already have in PatchFlow.</p>
+<img class="shot" src="/img/racks.webp" alt="The Racks page with three racks" width="1920" height="1200" loading="lazy">
+<h2>Add the rack</h2>
+<ol>
+<li>Open <b>Racks</b>. If you already have some, choose <b>Locked. Edit</b> first.</li>
+<li>Choose <b>Add rack</b>. On a phone, that’s inside <b>Add gear</b>.</li>
+<li>Give it a name, say where it is, and set how many spaces it has, up to 60. Small 10 inch racks work too.</li>
+</ol>
+<h2>Put gear in it</h2>
+<ul>
+<li>On a computer, drag gear in from <b>Not in a rack</b>. On a phone, choose <b>Add gear</b> and pick it.</li>
+<li>Power, switches, patch panels, shelves, drawers, and blank and vent panels are in the same list.</li>
+<li>If PatchFlow doesn’t know how tall something is, it asks once and remembers.</li>
+<li>Small gear, like a converter, can go on a shelf.</li>
+</ul>
+<h2>Use the back</h2>
+<p>Switch between <b>Front</b> and <b>Back</b> at the top. Gear can be mounted on either side, and PatchFlow won’t let two things take the same space.</p>
+<h2>Good to know</h2>
+<ul>
+<li>Every service shares the same racks.</li>
+<li>Hiding a rack only hides it for you.</li>
+<li>Taking something out of a rack doesn’t delete it.</li>
+<li>To tape a drawing inside the door, open the rack and choose <b>Print this rack</b>.</li>
+</ul>
+<footer><h2>Read next</h2><ul><li><a href="#power-and-network-in-a-rack">Power and network connections</a></li><li><a href="#what-goes-down-if-something-fails">What goes down if something fails</a></li></ul><p>Still stuck? Email <a href="mailto:hello@patchflow.io">hello@patchflow.io</a> and a person will help.</p></footer>
+</article>
+
+<article class="guide" id="power-and-network-in-a-rack" data-section="racks" aria-labelledby="power-and-network-in-a-rack-title">
+<nav class="crumbs" aria-label="Where you are"><a href="#top">Help</a><a href="#racks">Racks</a></nav>
+<h1 id="power-and-network-in-a-rack-title" tabindex="-1">Power and network connections</h1>
+<p class="lede">Say what’s plugged into each outlet and port once, and nobody has to trace a cable to find out.</p>
+<h2>Add your power and switches</h2>
+<ol>
+<li>Open <b>Racks</b> and choose <b>Locked. Edit</b>.</li>
+<li>Add <b>Power</b>, a <b>Network switch</b> or a <b>Patch panel</b> to a rack.</li>
+<li>Say how many outlets or ports it has. You can change that later.</li>
+</ol>
+<h2>Plug something in</h2>
+<ol>
+<li>Click the power, switch or patch panel in the rack, then click a free outlet or port.</li>
+<li>Type the name of what’s in it and pick it from the list. If it isn’t in PatchFlow, just use the name you typed.</li>
+<li>Choose <b>Plug it in</b>.</li>
+</ol>
+<p>You can start from the other end too. Open any piece of gear and choose <b>Plug in power</b> or <b>Plug in network</b>.</p>
+<h2>Patch panels</h2>
+<p>A patch panel port has two sides, so it takes two cables. After the first one, choose <b>Add the other side</b>.</p>
+<h2>Audio, lighting and video cables</h2>
+<p>Those come from their own pages, so you don’t enter them again. They show up when you open the gear in its rack.</p>
+<footer><h2>Read next</h2><ul><li><a href="#what-goes-down-if-something-fails">What goes down if something fails</a></li><li><a href="#building-a-rack">Building a rack</a></li><li><a href="#the-network-reference-page">The network reference page</a></li></ul><p>Still stuck? Email <a href="mailto:hello@patchflow.io">hello@patchflow.io</a> and a person will help.</p></footer>
+</article>
+
+<article class="guide" id="what-goes-down-if-something-fails" data-section="racks" aria-labelledby="what-goes-down-if-something-fails-title">
+<nav class="crumbs" aria-label="Where you are"><a href="#top">Help</a><a href="#racks">Racks</a></nav>
+<h1 id="what-goes-down-if-something-fails-title" tabindex="-1">What goes down if something fails</h1>
+<p class="lede">Before you unplug something, or when it dies mid-service, see what else goes with it.</p>
+<h2>Check something</h2>
+<ol>
+<li>Open <b>Racks</b> and click a piece of gear, like a power strip or a switch.</li>
+<li>Find <b>If this goes down</b> and read the sentence.</li>
+<li>Choose <b>Show what goes down</b> for the whole list. The racks light up to match.</li>
+</ol>
+<h2>What the list tells you</h2>
+<ul>
+<li><b>Loses power</b> is everything fed by it.</li>
+<li><b>Loses the network</b> is what can’t be reached any more.</li>
+<li><b>Loses a feed</b> is what stops getting its picture, sound or control.</li>
+<li><b>Goes quiet</b> is the mics and other inputs you’d lose.</li>
+<li><b>Stays on</b> is gear with a second power supply on something else.</li>
+</ul>
+<p class="tip"><b>It only knows what you’ve entered.</b> If some gear has no power or network port entered, the list says how many more things could be affected. Fill those in and the answer gets better.</p>
+<footer><h2>Read next</h2><ul><li><a href="#power-and-network-in-a-rack">Power and network connections</a></li><li><a href="#reporting-equipment-issues">Reporting equipment issues</a></li></ul><p>Still stuck? Email <a href="mailto:hello@patchflow.io">hello@patchflow.io</a> and a person will help.</p></footer>
+</article>
+
+<article class="guide" id="adding-gear-to-inventory" data-section="inventory" aria-labelledby="adding-gear-to-inventory-title">
+<nav class="crumbs" aria-label="Where you are"><a href="#top">Help</a><a href="#inventory">Inventory</a></nav>
+<h1 id="adding-gear-to-inventory-title" tabindex="-1">Adding gear to Inventory</h1>
+<p class="lede">Anything you’ve patched is already in Inventory. You only add what the patch can’t know, like spares, cables and stands.</p>
+<img class="shot" src="/img/inventory.webp" alt="The Items tab on the Inventory page" width="1920" height="1200" loading="lazy">
+<h2>Type a list</h2>
+<ol>
+<li>Open <b>Inventory</b> and choose <b>Add items</b>.</li>
+<li>Type one thing on each line, the way you’d say it: “15 20' XLRs, 6 in use, in bin 3 on shelf B”.</li>
+<li>Check what it understood, then add it.</li>
+</ol>
+<p>To fill in a serial number, price or notes as you go, choose <b>One at a time</b>.</p>
+<h2>Bring in a list you already have</h2>
+<p>Choose <b>More</b>, then <b>Import a list</b>. Paste the cells from your spreadsheet or choose a CSV file. You see what each line will do before anything is saved.</p>
+<h2>Say how many you own</h2>
+<p>PatchFlow counts the mics and lights your patch uses. It can’t know how many are in the drawer. Fill in <b>Have</b> for those and <b>Free</b> tells you what’s left.</p>
+<h2>Codes</h2>
+<p>Everything you add gets a short code, like MIC-014. You can change it to match the labels you already use, as long as no two things share one. To print labels, choose <b>Export</b>.</p>
+<h2>When something breaks</h2>
+<p>Open it. If you have a spare, choose <b>Swap it in</b> and say whether the old one needs repair. The patch, cables and rack space stay as they are. No spare? Edit it and mark it <b>Needs repair</b>.</p>
+<footer><h2>Read next</h2><ul><li><a href="#where-gear-is-kept">Where gear is kept</a></li><li><a href="#taking-gear-out-and-back">Taking gear out and back</a></li><li><a href="#reporting-equipment-issues">Reporting equipment issues</a></li></ul><p>Still stuck? Email <a href="mailto:hello@patchflow.io">hello@patchflow.io</a> and a person will help.</p></footer>
+</article>
+
+<article class="guide" id="where-gear-is-kept" data-section="inventory" aria-labelledby="where-gear-is-kept-title">
+<nav class="crumbs" aria-label="Where you are"><a href="#top">Help</a><a href="#inventory">Inventory</a></nav>
+<h1 id="where-gear-is-kept-title" tabindex="-1">Where gear is kept</h1>
+<p class="lede">Set up your storage once and anyone can look something up and walk straight to it.</p>
+<h2>Add your places</h2>
+<ol>
+<li>Open <b>Inventory</b> and the <b>Storage</b> tab.</li>
+<li>Type a place with what’s in it: “Storage closet, shelf B, bins 1 to 6”.</li>
+<li>Check what it will make, then choose <b>Add place</b>.</li>
+</ol>
+<h2>Put things in them</h2>
+<ul>
+<li>Open a place and choose <b>Move something here</b> or <b>Add new things here</b>.</li>
+<li>Or type the place when you add an item. If it’s new, PatchFlow makes it for you.</li>
+<li>Things can go inside a case too. Take the case out and everything in it goes along.</li>
+</ul>
+<h2>Label the shelves</h2>
+<p>Open a place and choose <b>Print a label</b>. Scan it with a phone to see what’s supposed to be there.</p>
+<h2>Find something</h2>
+<p>Search in the <b>Items</b> tab by name, code or place. Typing “shelf b” shows what’s on that shelf.</p>
+<footer><h2>Read next</h2><ul><li><a href="#adding-gear-to-inventory">Adding gear to Inventory</a></li><li><a href="#taking-gear-out-and-back">Taking gear out and back</a></li></ul><p>Still stuck? Email <a href="mailto:hello@patchflow.io">hello@patchflow.io</a> and a person will help.</p></footer>
+</article>
+
+<article class="guide" id="taking-gear-out-and-back" data-section="inventory" aria-labelledby="taking-gear-out-and-back-title">
+<nav class="crumbs" aria-label="Where you are"><a href="#top">Help</a><a href="#inventory">Inventory</a></nav>
+<h1 id="taking-gear-out-and-back-title" tabindex="-1">Taking gear out and back</h1>
+<p class="lede">Make a list for a service, take it out, and see what still hasn’t come back.</p>
+<h2>Make the list</h2>
+<ol>
+<li>Open <b>Inventory</b> and the <b>Going out</b> tab, and pick the service.</li>
+<li>Type what it needs, like “12 20' XLRs”.</li>
+<li>Read each line. It says how many are free, whether you’re short, and if another service on the same days was promised them.</li>
+</ol>
+<p>Don’t own something yet? Add it anyway. It shows as something to get.</p>
+<h2>Take it out and bring it back</h2>
+<ul>
+<li>Choose <b>Take it all out</b>, or take things out one line at a time.</li>
+<li>Afterward, choose <b>Bring it all back</b>, or bring back what you have so far.</li>
+<li>If something didn’t make it, choose <b>Bring back</b> on its line and mark it lost.</li>
+</ul>
+<h2>Scan instead</h2>
+<p>Choose <b>Scan</b> and point your phone at each label. No label, or no camera? Type the code or the name.</p>
+<h2>Lend something to a person</h2>
+<p>Open the item, choose to take it out, and pick <b>A person</b>. It shows under <b>Also out</b> until it’s back, and the item keeps a history of where it’s been.</p>
+<footer><h2>Read next</h2><ul><li><a href="#adding-gear-to-inventory">Adding gear to Inventory</a></li><li><a href="#where-gear-is-kept">Where gear is kept</a></li><li><a href="#creating-a-service">Creating a service</a></li></ul><p>Still stuck? Email <a href="mailto:hello@patchflow.io">hello@patchflow.io</a> and a person will help.</p></footer>
 </article>
 
 <article class="guide" id="reporting-equipment-issues" data-section="equipment" aria-labelledby="reporting-equipment-issues-title">
