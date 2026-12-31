@@ -84,6 +84,34 @@
 .no-results p:first-child{font-size:22px;font-weight:600;letter-spacing:-.4px;color:var(--text-bright);margin-bottom:12px;overflow-wrap:anywhere}
 .no-results a{color:var(--accent-bright)}.no-results a:hover{color:white}
 
+/* Articles. The one in the address shows and the blocks step aside, with or without JavaScript. */
+a.help-article{text-decoration:none}
+.guide{display:none;max-width:720px;margin:0 auto;padding:64px 0 110px;font-size:17px;line-height:1.65;color:var(--text-secondary)}
+.guide:target{display:block}
+body:has(.guide:target) :is(.help-hero,.help-content,.no-results){display:none}
+.crumbs{display:flex;flex-wrap:wrap;align-items:center;margin:0 0 14px -10px;font-size:15px}
+.crumbs a{display:inline-flex;align-items:center;min-height:44px;padding:0 10px;border-radius:99px;text-decoration:none;color:var(--text-secondary)}.crumbs a:hover{color:white}
+.crumbs a+a:before{content:"";width:8px;height:8px;margin-right:10px;border-radius:99px;background:var(--disc)}
+.guide h1{font-size:clamp(34px,5vw,52px);line-height:1.06;letter-spacing:-.045em;font-weight:720;margin:0 0 20px;color:var(--text-bright);outline:none}
+.guide .lede{max-width:none;margin:0 0 28px;font-size:20px;line-height:1.5;color:var(--text)}
+.guide h2{font-size:23px;line-height:1.25;letter-spacing:-.025em;font-weight:650;margin:44px 0 12px;color:var(--text-bright)}
+.guide p{margin:0 0 16px}.guide b{font-weight:600;color:var(--text-bright)}
+.guide :is(p,li,dd,td) a{color:var(--accent-bright);text-underline-offset:3px;text-decoration:underline;text-decoration-color:var(--border3)}.guide :is(p,li,dd,td) a:hover{color:white}
+.guide :is(ol,ul){margin:0 0 20px;padding:0;list-style:none}.guide li{position:relative;margin:0 0 10px;padding-left:22px}
+.guide ul>li:before{content:"";position:absolute;left:4px;top:.72em;width:6px;height:6px;border-radius:99px;background:var(--muted)}
+.guide ol{counter-reset:step}.guide ol>li{counter-increment:step;margin-bottom:14px;padding-left:42px}
+.guide ol>li:before{content:counter(step);position:absolute;left:0;top:0;width:28px;height:28px;border-radius:99px;background:var(--surface3);color:var(--text-bright);font-size:14px;font-weight:600;line-height:28px;text-align:center}
+.guide dl{margin:0 0 20px}.guide dt{font-weight:600;color:var(--text-bright)}.guide dd{margin:2px 0 14px}
+.guide .tip{margin:28px 0;padding:18px 22px;border-radius:18px;background:var(--surface2)}
+.guide :is(code,pre){font-family:var(--mono);font-size:15px;color:var(--text)}.guide code{padding:2px 7px;border-radius:7px;background:var(--surface3)}
+.guide pre{margin:0 0 20px;padding:18px 22px;border-radius:18px;background:var(--surface2);line-height:1.7;white-space:pre-wrap;overflow-wrap:anywhere}
+.guide .shot{width:100%;margin:28px 0;border:1px solid var(--border2);border-radius:18px}
+.guide .table{margin:0 0 20px;overflow-x:auto}.guide table{width:100%;border-collapse:collapse;font-size:15px;line-height:1.4}
+.guide :is(th,td){padding:12px 14px 12px 0;border-bottom:1px solid var(--border);text-align:left;font-weight:400}.guide thead th{color:var(--muted)}.guide tbody th{color:var(--text-bright);font-weight:500}
+.guide footer{margin-top:56px;padding-top:8px;border-top:1px solid var(--border)}.guide footer h2{margin-top:28px}.guide footer p{margin:24px 0 0}
+.guide[data-section]{--disc:var(--accent2)}.guide[data-section=services]{--disc:var(--green2)}.guide[data-section=lighting]{--disc:var(--lighting)}.guide[data-section=stage]{--disc:var(--video)}.guide[data-section=network]{--disc:var(--teal)}.guide[data-section=equipment]{--disc:var(--amber)}.guide[data-section=account]{--disc:var(--text-secondary)}
+@media(max-width:640px){.guide{padding:28px 0 72px}.guide .lede{font-size:18px}.guide h2{margin-top:36px}.guide table{font-size:14px}.guide :is(th,td){padding-right:12px}}
+
 /* Footer */
 .footer-inner p{font-size:13px;color:var(--text-secondary);margin:0}.footer-inner p a{color:var(--accent-bright)}
 
@@ -100,7 +128,7 @@
 <a class="pill" href="/#login">Log in</a><a class="pill main" href="/#signup">Sign up</a>
 </nav>
 
-<div class="help-hero">
+<div class="help-hero" id="top">
   <div class="wrap">
     <h1>How can we help?</h1>
     <p class="intro">Guides for setting up your patch, tracking what changes, and getting your team ready.</p>
@@ -116,136 +144,136 @@
   <section class="help-section" data-section="getting-started" id="getting-started">
     <h2>Getting started</h2>
     <div class="article-grid">
-      <div class="help-article" data-title="Getting started with PatchFlow" data-tags="setup onboarding first time" data-content="organization venue service account create new">
+      <a class="help-article" href="#getting-started-with-patchflow" data-title="Getting started with PatchFlow" data-tags="setup onboarding first time" data-content="organization venue service account create new">
         <h3>Getting started with PatchFlow</h3>
-        <p>How to set up your organization, add your first venue, and create your first service.</p>
-      </div>
-      <div class="help-article" data-title="Setting up your audio patch" data-tags="audio patch inputs channels" data-content="channel numbers snake assignments mic models microphone stage box">
+        <p>How to make your account, build your first patch, and add another room.</p>
+      </a>
+      <a class="help-article" href="#setting-up-your-audio-patch" data-title="Setting up your audio patch" data-tags="audio patch inputs channels" data-content="channel numbers snake assignments mic models microphone stage box">
         <h3>Setting up your audio patch</h3>
         <p>How to add inputs, set channel numbers, snake assignments, and mic models.</p>
-      </div>
-      <div class="help-article" data-title="Inviting your team" data-tags="team invite roles" data-content="engineers viewers email members organization">
+      </a>
+      <a class="help-article" href="#inviting-your-team" data-title="Inviting your team" data-tags="team invite roles" data-content="engineers viewers email members organization">
         <h3>Inviting your team</h3>
         <p>How to invite engineers and viewers to your organization.</p>
-      </div>
-      <div class="help-article" data-title="Understanding roles" data-tags="roles permissions team" data-content="owner admin engineer viewer access">
+      </a>
+      <a class="help-article" href="#understanding-roles" data-title="Understanding roles" data-tags="roles permissions team" data-content="owner admin engineer viewer access">
         <h3>Understanding roles</h3>
-        <p>Owner, Admin, Engineer, and Viewer — what each role can do.</p>
-      </div>
+        <p>Owner, Admin, Engineer and Viewer, and what each role can do.</p>
+      </a>
     </div>
   </section>
 
   <section class="help-section" data-section="services" id="services">
     <h2>Services and change tracking</h2>
     <div class="article-grid">
-      <div class="help-article" data-title="Creating a service" data-tags="service create template" data-content="new service scratch weekly event">
+      <a class="help-article" href="#creating-a-service" data-title="Creating a service" data-tags="service create template" data-content="new service scratch weekly event">
         <h3>Creating a service</h3>
         <p>How to create a new service from scratch or from a template.</p>
-      </div>
-      <div class="help-article" data-title="Understanding change tracking" data-tags="changes tracking normal setup" data-content="compare differences what changed master patch">
+      </a>
+      <a class="help-article" href="#understanding-change-tracking" data-title="Understanding change tracking" data-tags="changes tracking normal setup" data-content="compare differences what changed master patch">
         <h3>Understanding change tracking</h3>
         <p>How PatchFlow compares each service against your normal setup and shows what’s different.</p>
-      </div>
-      <div class="help-article" data-title="The service day view" data-tags="service day mobile Sunday volunteers" data-content="morning brief changes checks setup notes phone">
+      </a>
+      <a class="help-article" href="#the-service-day-view" data-title="The service day view" data-tags="service day mobile Sunday volunteers" data-content="morning brief changes checks setup notes phone">
         <h3>The service day view</h3>
         <p>The mobile-friendly Sunday morning brief showing changes, checks, and setup notes.</p>
-      </div>
-      <div class="help-article" data-title="Sharing a service with your team" data-tags="share link volunteers read only" data-content="read-only access no account guest">
+      </a>
+      <a class="help-article" href="#sharing-a-service-with-your-team" data-title="Sharing a service with your team" data-tags="share link volunteers read only" data-content="read-only access no account guest">
         <h3>Sharing a service with your team</h3>
-        <p>How to generate a share link that gives read-only access to your full service without requiring an account.</p>
-      </div>
+        <p>How to send a link anyone can open without an account, and what they’ll see.</p>
+      </a>
     </div>
   </section>
 
   <section class="help-section" data-section="audio" id="audio">
     <h2>Audio</h2>
     <div class="article-grid">
-      <div class="help-article" data-title="Importing a patch sheet" data-tags="import PDF CSV patch sheet" data-content="upload existing spreadsheet file">
+      <a class="help-article" href="#importing-a-patch-sheet" data-title="Importing a patch sheet" data-tags="import PDF CSV patch sheet" data-content="upload existing spreadsheet file">
         <h3>Importing a patch sheet</h3>
-        <p>How to import an existing patch sheet from a PDF or CSV file.</p>
-      </div>
-      <div class="help-article" data-title="Audio labels and QR codes" data-tags="labels QR print snake" data-content="qr codes snake inputs stickers printing">
+        <p>How to bring in a spreadsheet, a PDF, a photo, or an X32 or M32 scene.</p>
+      </a>
+      <a class="help-article" href="#audio-labels-and-qr-codes" data-title="Audio labels and QR codes" data-tags="labels QR print snake" data-content="qr codes snake inputs stickers printing">
         <h3>Audio labels and QR codes</h3>
-        <p>How to print labels for your snake inputs with QR codes that link to PatchFlow.</p>
-      </div>
-      <div class="help-article" data-title="Copying the briefing" data-tags="briefing copy changes share" data-content="plain text change summary slack text message">
+        <p>How to print stickers for your inputs that show their details when you scan them.</p>
+      </a>
+      <a class="help-article" href="#copying-the-briefing" data-title="Copying the briefing" data-tags="briefing copy changes share" data-content="plain text change summary slack text message">
         <h3>Copying the briefing</h3>
         <p>How to copy a plain-text change summary to share with your team via Slack or text.</p>
-      </div>
+      </a>
     </div>
   </section>
 
   <section class="help-section" data-section="lighting" id="lighting">
     <h2>Lighting</h2>
     <div class="article-grid">
-      <div class="help-article" data-title="Setting up your lighting patch" data-tags="lighting fixtures DMX universe" data-content="dmx addresses universes channels">
+      <a class="help-article" href="#setting-up-your-lighting-patch" data-title="Setting up your lighting patch" data-tags="lighting fixtures DMX universe" data-content="dmx addresses universes channels">
         <h3>Setting up your lighting patch</h3>
         <p>How to add fixtures, assign DMX addresses, and organize universes.</p>
-      </div>
-      <div class="help-article" data-title="The lighting plot" data-tags="lighting plot fixtures layout" data-content="stage plot visual layout positions">
+      </a>
+      <a class="help-article" href="#the-lighting-plot" data-title="The lighting plot" data-tags="lighting plot fixtures layout" data-content="stage plot visual layout positions">
         <h3>The lighting plot</h3>
         <p>How to place fixtures on the stage plot and read the visual layout.</p>
-      </div>
+      </a>
     </div>
   </section>
 
   <section class="help-section" data-section="stage" id="stage">
     <h2>Stage</h2>
     <div class="article-grid">
-      <div class="help-article" data-title="Setting up your stage layout" data-tags="stage layout instruments plot" data-content="infrastructure stage canvas">
+      <a class="help-article" href="#setting-up-your-stage-layout" data-title="Setting up your stage layout" data-tags="stage layout instruments plot" data-content="infrastructure stage canvas">
         <h3>Setting up your stage layout</h3>
         <p>How to place instruments and infrastructure on the stage canvas.</p>
-      </div>
-      <div class="help-article" data-title="Connecting stage positions to your patch" data-tags="stage connections cables patch" data-content="positions audio inputs cable routing">
+      </a>
+      <a class="help-article" href="#connecting-stage-positions-to-your-patch" data-title="Connecting stage positions to your patch" data-tags="stage connections cables patch" data-content="positions audio inputs cable routing">
         <h3>Connecting stage positions to your patch</h3>
         <p>How to link stage positions to audio inputs and see cable routing.</p>
-      </div>
+      </a>
     </div>
   </section>
 
   <section class="help-section" data-section="network" id="network">
     <h2>Network</h2>
     <div class="article-grid">
-      <div class="help-article" data-title="The network reference page" data-tags="network IP devices reference" data-content="ip addresses subnets device information">
+      <a class="help-article" href="#the-network-reference-page" data-title="The network reference page" data-tags="network IP devices reference" data-content="ip addresses subnets device information">
         <h3>The network reference page</h3>
-        <p>How to document IP addresses, subnets, and device information for your entire network.</p>
-      </div>
-      <div class="help-article" data-title="Adding devices to your network" data-tags="network devices add" data-content="manual producer computers network switches">
+        <p>How to see every address in the room, what’s free, and what’s doubled up.</p>
+      </a>
+      <a class="help-article" href="#adding-devices-to-your-network" data-title="Adding devices to your network" data-tags="network devices add" data-content="manual producer computers network switches">
         <h3>Adding devices to your network</h3>
-        <p>How to add manually documented devices like producer computers and network switches.</p>
-      </div>
+        <p>How to add computers, switches and anything else with an address.</p>
+      </a>
     </div>
   </section>
 
   <section class="help-section" data-section="equipment" id="equipment">
     <h2>Equipment</h2>
     <div class="article-grid">
-      <div class="help-article" data-title="Reporting equipment issues" data-tags="equipment issues workaround" data-content="report known issue broken gear">
+      <a class="help-article" href="#reporting-equipment-issues" data-title="Reporting equipment issues" data-tags="equipment issues workaround" data-content="report known issue broken gear">
         <h3>Reporting equipment issues</h3>
         <p>How to report a known issue with a piece of gear so your team is aware.</p>
-      </div>
-      <div class="help-article" data-title="Patch checkpoints" data-tags="checkpoint restore backup" data-content="save restore master patch state accidental changes undo">
+      </a>
+      <a class="help-article" href="#patch-checkpoints" data-title="Patch checkpoints" data-tags="checkpoint restore backup" data-content="save restore master patch state accidental changes undo">
         <h3>Patch checkpoints</h3>
         <p>How to save and restore your master patch state in case of accidental changes.</p>
-      </div>
-      <div class="help-article" data-title="Equipment photos" data-tags="photos equipment reference" data-content="attach reference photo input fixture device image picture">
+      </a>
+      <a class="help-article" href="#equipment-photos" data-title="Equipment photos" data-tags="photos equipment reference" data-content="attach reference photo input fixture device image picture">
         <h3>Equipment photos</h3>
-        <p>How to attach a reference photo to an input, fixture, or device.</p>
-      </div>
+        <p>How to attach a reference photo to an input, a light or a video source.</p>
+      </a>
     </div>
   </section>
 
   <section class="help-section" data-section="account" id="account">
     <h2>Account and settings</h2>
     <div class="article-grid">
-      <div class="help-article" data-title="Changing your workspace type" data-tags="workspace settings type" data-content="church touring production company">
+      <a class="help-article" href="#changing-your-workspace-type" data-title="Changing your workspace type" data-tags="workspace settings type" data-content="church touring production company">
         <h3>Changing your workspace type</h3>
         <p>How to change between Church, Touring, Production Company, and other workspace types.</p>
-      </div>
-      <div class="help-article" data-title="Managing your team" data-tags="team roles invite remove" data-content="invite members change roles remove people organization">
+      </a>
+      <a class="help-article" href="#managing-your-team" data-title="Managing your team" data-tags="team roles invite remove" data-content="invite members change roles remove people organization">
         <h3>Managing your team</h3>
         <p>How to invite members, change roles, and remove people from your organization.</p>
-      </div>
+      </a>
       <div class="help-article contact-card" data-title="Still have questions?" data-tags="contact support help email" data-content="hello@patchflow.io contact us support">
         <h3>Still have questions?</h3>
         <p>Contact us at hello@patchflow.io</p>
@@ -260,6 +288,549 @@
   <p>Try different keywords or <a href="mailto:hello@patchflow.io">contact us</a>.</p>
 </div>
 
+<!-- One article for each block above. A block links to its article's id, so each has an address to share: /help#inviting-your-team -->
+<div class="guides wrap">
+<article class="guide" id="getting-started-with-patchflow" data-section="getting-started" aria-labelledby="getting-started-with-patchflow-title">
+<nav class="crumbs" aria-label="Where you are"><a href="#top">Help</a><a href="#getting-started">Getting started</a></nav>
+<h1 id="getting-started-with-patchflow-title" tabindex="-1">Getting started with PatchFlow</h1>
+<p class="lede">You can go from nothing to a working input list in a few minutes. Start with what you know and fill in the rest later.</p>
+<h2>Make your account</h2>
+<ol>
+<li><a href="/#signup">Sign up</a> with your email.</li>
+<li>Type the name of your church, band, venue or company and pick what kind it is. That sets the words PatchFlow uses, and you can change it later.</li>
+</ol>
+<h2>Tell it what’s on your stage</h2>
+<p>PatchFlow asks “What have you got?” Answer in whichever way is easiest:</p>
+<ul>
+<li><b>Say it.</b> Type something like “drums, bass, two guitars, three singers”, or paste a list, then choose <b>Build it</b>.</li>
+<li><b>Use the list you already have.</b> Drop in a spreadsheet, a PDF, a photo of a printed sheet, or an X32 or M32 scene file.</li>
+<li><b>Start from something close.</b> Pick one of the examples and change it.</li>
+</ul>
+<p>Check what it made, answer any questions it asks, and save. Nothing is saved until you say it looks right. If you’d rather look around first, choose <b>Skip for now</b>.</p>
+<h2>What you have now</h2>
+<p>What you saved is your <b>normal setup</b>: how the room is patched when nothing special is going on. Every service starts from it. When something changes for one Sunday, you change it in that service and the normal setup stays as it was.</p>
+<h2>Add another room</h2>
+<ol>
+<li>Open the menu under your name and choose <b>Settings</b>, then <b>Organization</b>.</li>
+<li>Under <b>Rooms</b>, type a name and choose <b>Add room</b>. Owners and admins can do this.</li>
+<li>Switch rooms by choosing the room’s name at the top of the sidebar.</li>
+</ol>
+<p class="tip"><b>Your words may be different.</b> These guides say “service”, “room” and “normal setup”, which is what churches see. A venue sees “show” and “house setup”, and a tour sees “tour baseline”. They work the same way.</p>
+<footer><h2>Read next</h2><ul><li><a href="#setting-up-your-audio-patch">Setting up your audio patch</a></li><li><a href="#creating-a-service">Creating a service</a></li><li><a href="#inviting-your-team">Inviting your team</a></li></ul><p>Still stuck? Email <a href="mailto:hello@patchflow.io">hello@patchflow.io</a> and a person will help.</p></footer>
+</article>
+
+<article class="guide" id="setting-up-your-audio-patch" data-section="getting-started" aria-labelledby="setting-up-your-audio-patch-title">
+<nav class="crumbs" aria-label="Where you are"><a href="#top">Help</a><a href="#getting-started">Getting started</a></nav>
+<h1 id="setting-up-your-audio-patch-title" tabindex="-1">Setting up your audio patch</h1>
+<p class="lede">The Audio page lists every input, what’s plugged into it, and where it goes. Set up the normal setup first, because every service starts from it.</p>
+<img class="shot" src="/img/audio.webp" alt="The Audio page, with the Inputs tab open" width="1920" height="1200" loading="lazy">
+<h2>Unlock it</h2>
+<p>The normal setup opens locked so nobody changes it by accident. Choose <b>Locked. Edit</b> under the page title. When you’re finished, choose <b>Editing for every service. Done</b> to lock it again.</p>
+<h2>Add an input</h2>
+<ol>
+<li>Open <b>Audio</b> and stay on the <b>Inputs</b> tab.</li>
+<li>Choose <b>Add input</b>, fill in what you know, and choose <b>Add</b>.</li>
+</ol>
+<h2>Fill in the details</h2>
+<p>Click an input to open it, then choose <b>Edit</b>. Each answer saves by itself.</p>
+<dl>
+<dt>What it is</dt><dd>Wired mic, wireless mic, DI, line, playback and so on, with the mic or DI model, the stand, the gain and 48V.</dd>
+<dt>Where it plugs in</dt><dd>Pick the snake and the jack. If it goes straight into a stage box, pick the box and its input instead.</dd>
+<dt>On each console</dt><dd>The channel it’s on, and what it arrives on. If you have more than one console, each has its own.</dd>
+<dt>Notes</dt><dd>Anything the person patching it should know.</dd>
+</dl>
+<p>For quick fixes, double-click a value in the table and type. Enter moves down and Tab moves across.</p>
+<h2>The other tabs</h2>
+<dl>
+<dt>Signal path</dt><dd>Follow one source from the stage to the console.</dd>
+<dt>Snakes</dt><dd>Every jack on each snake and what’s in it.</dd>
+<dt>Wireless</dt><dd>Receivers and transmitters, with who’s on each channel.</dd>
+<dt>Monitors</dt><dd>Who hears what.</dd>
+<dt>Outputs</dt><dd>What leaves the console and where it goes.</dd>
+</dl>
+<footer><h2>Read next</h2><ul><li><a href="#importing-a-patch-sheet">Importing a patch sheet</a></li><li><a href="#audio-labels-and-qr-codes">Audio labels and QR codes</a></li><li><a href="#understanding-change-tracking">Understanding change tracking</a></li></ul><p>Still stuck? Email <a href="mailto:hello@patchflow.io">hello@patchflow.io</a> and a person will help.</p></footer>
+</article>
+
+<article class="guide" id="inviting-your-team" data-section="getting-started" aria-labelledby="inviting-your-team-title">
+<nav class="crumbs" aria-label="Where you are"><a href="#top">Help</a><a href="#getting-started">Getting started</a></nav>
+<h1 id="inviting-your-team-title" tabindex="-1">Inviting your team</h1>
+<p class="lede">Owners and admins can invite people by email. Each person gets their own account.</p>
+<ol>
+<li>Open the menu under your name and choose <b>Team</b>.</li>
+<li>Type the person’s email address.</li>
+<li>Pick a role: <b>Admin</b>, <b>Engineer</b> or <b>Viewer</b>. If you’re not sure, see <a href="#understanding-roles">Understanding roles</a>.</li>
+<li>Choose <b>Invite</b>.</li>
+</ol>
+<p>They get an email with a link to join. Until they do, they show as <b>Pending</b> in the list.</p>
+<h2>If the email doesn’t arrive</h2>
+<ul>
+<li>Ask them to check spam, and check that the address in the list is right.</li>
+<li>Choose <b>Resend</b> beside their name. An invitation stops working after 7 days, and resending makes a new one.</li>
+<li>If the address was wrong, choose <b>Cancel</b> and invite the right one.</li>
+</ul>
+<p class="tip"><b>Only need them to look?</b> Volunteers and guests don’t need an account. <a href="#sharing-a-service-with-your-team">Send them a link</a> instead.</p>
+<footer><h2>Read next</h2><ul><li><a href="#understanding-roles">Understanding roles</a></li><li><a href="#managing-your-team">Managing your team</a></li><li><a href="#sharing-a-service-with-your-team">Sharing a service with your team</a></li></ul><p>Still stuck? Email <a href="mailto:hello@patchflow.io">hello@patchflow.io</a> and a person will help.</p></footer>
+</article>
+
+<article class="guide" id="understanding-roles" data-section="getting-started" aria-labelledby="understanding-roles-title">
+<nav class="crumbs" aria-label="Where you are"><a href="#top">Help</a><a href="#getting-started">Getting started</a></nav>
+<h1 id="understanding-roles-title" tabindex="-1">Understanding roles</h1>
+<p class="lede">Everyone on your team has one role, and it decides what they can change. Everybody can look at everything and export it.</p>
+<div class="table"><table>
+<thead><tr><th scope="col">What they can do</th><th scope="col">Owner</th><th scope="col">Admin</th><th scope="col">Engineer</th><th scope="col">Viewer</th></tr></thead>
+<tbody>
+<tr><th scope="row">Look and export</th><td>Yes</td><td>Yes</td><td>Yes</td><td>Yes</td></tr>
+<tr><th scope="row">Make and edit services</th><td>Yes</td><td>Yes</td><td>Yes</td><td>No</td></tr>
+<tr><th scope="row">Edit the normal setup</th><td>Yes</td><td>Yes</td><td>Yes</td><td>No</td></tr>
+<tr><th scope="row">Make share links</th><td>Yes</td><td>Yes</td><td>Yes</td><td>No</td></tr>
+<tr><th scope="row">Report a problem</th><td>Yes</td><td>Yes</td><td>Yes</td><td>No</td></tr>
+<tr><th scope="row">Save a checkpoint</th><td>Yes</td><td>Yes</td><td>Yes</td><td>No</td></tr>
+<tr><th scope="row">Restore a checkpoint</th><td>Yes</td><td>Yes</td><td>No</td><td>No</td></tr>
+<tr><th scope="row">Mark a problem fixed</th><td>Yes</td><td>Yes</td><td>No</td><td>No</td></tr>
+<tr><th scope="row">Turn off share links</th><td>Yes</td><td>Yes</td><td>No</td><td>No</td></tr>
+<tr><th scope="row">Delete services</th><td>Yes</td><td>Yes</td><td>No</td><td>No</td></tr>
+<tr><th scope="row">Invite and manage people</th><td>Yes</td><td>Yes</td><td>No</td><td>No</td></tr>
+<tr><th scope="row">Delete rooms</th><td>Yes</td><td>No</td><td>No</td><td>No</td></tr>
+<tr><th scope="row">Change the workspace type</th><td>Yes</td><td>No</td><td>No</td><td>No</td></tr>
+</tbody></table></div>
+<h2>Which one to pick</h2>
+<dl>
+<dt>Admin</dt><dd>Someone who runs production with you.</dd>
+<dt>Engineer</dt><dd>Anyone who patches, mixes, lights or runs video and needs to change things.</dd>
+<dt>Viewer</dt><dd>Someone who needs to see the setup every week and never edits it.</dd>
+</dl>
+<p>To change somebody’s role, see <a href="#managing-your-team">Managing your team</a>.</p>
+<footer><h2>Read next</h2><ul><li><a href="#inviting-your-team">Inviting your team</a></li><li><a href="#managing-your-team">Managing your team</a></li></ul><p>Still stuck? Email <a href="mailto:hello@patchflow.io">hello@patchflow.io</a> and a person will help.</p></footer>
+</article>
+
+<article class="guide" id="creating-a-service" data-section="services" aria-labelledby="creating-a-service-title">
+<nav class="crumbs" aria-label="Where you are"><a href="#top">Help</a><a href="#services">Services and change tracking</a></nav>
+<h1 id="creating-a-service-title" tabindex="-1">Creating a service</h1>
+<p class="lede">Make a service for each weekend, concert or special event. It starts as a copy of a template, and whatever you change stays with that service.</p>
+<ol>
+<li>Go to <b>Services</b> and choose <b>New service</b>.</li>
+<li>Give it a name, and say whether it’s a regular service or a special event.</li>
+<li>Pick a date, or leave it empty and add it later.</li>
+<li>Under <b>Start from</b>, pick a template. <b>Blank</b> starts with nothing chosen, and you add audio, lighting and video yourself.</li>
+<li>Choose <b>Create service</b>.</li>
+</ol>
+<p>Bands and tours are asked where they’re playing. If that venue is new, PatchFlow adds it for you.</p>
+<h2>Make a template</h2>
+<p>Turn on <b>Save as a template to reuse</b> when you make one. Templates don’t have a date. Find them under <b>Templates</b> on the Services page, open one, and choose <b>Use this template</b>.</p>
+<h2>Copy, archive or delete one</h2>
+<p>Open the service and choose <b>More</b>. You can edit its name and date, duplicate it, archive it, or delete it. An archived service can be brought back. A deleted one can’t, but the normal setup and your other services aren’t touched.</p>
+<h2>Say where it stands</h2>
+<p>Click the status under the title to switch between <b>Planning</b>, <b>Ready</b> and <b>Live now</b>.</p>
+<footer><h2>Read next</h2><ul><li><a href="#understanding-change-tracking">Understanding change tracking</a></li><li><a href="#the-service-day-view">The service day view</a></li><li><a href="#sharing-a-service-with-your-team">Sharing a service with your team</a></li></ul><p>Still stuck? Email <a href="mailto:hello@patchflow.io">hello@patchflow.io</a> and a person will help.</p></footer>
+</article>
+
+<article class="guide" id="understanding-change-tracking" data-section="services" aria-labelledby="understanding-change-tracking-title">
+<nav class="crumbs" aria-label="Where you are"><a href="#top">Help</a><a href="#services">Services and change tracking</a></nav>
+<h1 id="understanding-change-tracking-title" tabindex="-1">Understanding change tracking</h1>
+<p class="lede">PatchFlow compares each service with your normal setup and lists only what’s different. Nobody has to write the changes down.</p>
+<h2>Where to see them</h2>
+<ul>
+<li>Open a service. <b>What’s different</b> lists every change by page, in plain sentences. Choose one to go to it.</li>
+<li>On Audio, Lighting, Video, Stage and Network, look for the amber <b>changes from normal</b> under the page title. In a table, an amber dot marks each value that was changed.</li>
+</ul>
+<h2>Change one service, or all of them</h2>
+<dl>
+<dt>Only this service</dt><dd>Open the service first, then make the change. The normal setup stays as it was.</dd>
+<dt>Every service</dt><dd>Open your normal setup from the menu in the sidebar, choose <b>Locked. Edit</b>, and change it there. Services follow it, except where they have a change of their own.</dd>
+</dl>
+<p>The name in the sidebar, above the list of pages, always says which one you’re working on.</p>
+<p>If a page says <b>Uses the normal setup</b>, that service doesn’t have its own copy yet, so a change there changes every service. Click it and choose <b>Give it its own setup</b>.</p>
+<h2>Keep a change for good</h2>
+<p>If a service turned out better than normal, open that page in the service and choose <b>More</b>, <b>Manage this service’s setup</b>, then <b>Make this the normal setup</b>.</p>
+<h2>Check it off</h2>
+<p>When you’ve looked over a page, choose <b>Mark reviewed</b>. If anyone changes it after that, it says <b>Changed since it was reviewed</b>.</p>
+<footer><h2>Read next</h2><ul><li><a href="#creating-a-service">Creating a service</a></li><li><a href="#copying-the-briefing">Copying the briefing</a></li><li><a href="#patch-checkpoints">Patch checkpoints</a></li></ul><p>Still stuck? Email <a href="mailto:hello@patchflow.io">hello@patchflow.io</a> and a person will help.</p></footer>
+</article>
+
+<article class="guide" id="the-service-day-view" data-section="services" aria-labelledby="the-service-day-view-title">
+<nav class="crumbs" aria-label="Where you are"><a href="#top">Help</a><a href="#services">Services and change tracking</a></nav>
+<h1 id="the-service-day-view-title" tabindex="-1">The service day view</h1>
+<p class="lede">The day view is for setting up with a phone in one hand. It shows what’s wrong, what’s different and what to know, and nothing else.</p>
+<p>Open the service and choose <b>Open day view</b>.</p>
+<h2>What’s on it</h2>
+<dl>
+<dt>To look at</dt><dd>Conflicts, like two lights on the same address, and problems your team has reported.</dd>
+<dt>What’s different</dt><dd>Every change from the normal setup. If there’s nothing, set it up like normal.</dd>
+<dt>Notes</dt><dd>Anything your team wrote down for this service.</dd>
+<dt>Open a page</dt><dd>Go to audio, lighting, video, stage or network, and see whether each has been reviewed.</dd>
+</dl>
+<h2>Handy on the day</h2>
+<ul>
+<li>Tap a page name at the top to see only that part.</li>
+<li>Search for a channel, light or device from the bar at the bottom.</li>
+<li>When you come back to it, it checks for changes again.</li>
+<li>If something breaks, tap <b>Something broken? Report it</b> at the bottom.</li>
+</ul>
+<p>The day view needs an account. For someone who doesn’t have one, <a href="#sharing-a-service-with-your-team">send a link</a>.</p>
+<footer><h2>Read next</h2><ul><li><a href="#sharing-a-service-with-your-team">Sharing a service with your team</a></li><li><a href="#reporting-equipment-issues">Reporting equipment issues</a></li><li><a href="#understanding-change-tracking">Understanding change tracking</a></li></ul><p>Still stuck? Email <a href="mailto:hello@patchflow.io">hello@patchflow.io</a> and a person will help.</p></footer>
+</article>
+
+<article class="guide" id="sharing-a-service-with-your-team" data-section="services" aria-labelledby="sharing-a-service-with-your-team-title">
+<nav class="crumbs" aria-label="Where you are"><a href="#top">Help</a><a href="#services">Services and change tracking</a></nav>
+<h1 id="sharing-a-service-with-your-team-title" tabindex="-1">Sharing a service with your team</h1>
+<p class="lede">Send a link to anyone who needs to look. They don’t sign in, and they can’t change anything.</p>
+<ol>
+<li>Open the service and choose <b>Share</b>.</li>
+<li>Pick how long the link works: a day, a week, a month, or until you turn it off.</li>
+<li>Choose <b>Create link</b>, then <b>Copy link</b>. On a phone, <b>Send link</b> opens your usual sharing options.</li>
+</ol>
+<h2>What they see</h2>
+<dl>
+<dt>A link to a service</dt><dd>What’s different from the normal setup, the notes, and what’s been reviewed.</dd>
+<dt>A link to a full list</dt><dd>Choose <b>Share</b> on the Audio, Lighting or Video page. That link shows the whole patch.</dd>
+</dl>
+<p>An audio link can carry more. Once it’s made, owners and admins can add the stage plot, who to call, and a note. That makes it a good thing to send ahead to a venue.</p>
+<h2>Print the code</h2>
+<p>Every link has a QR code. Choose <b>Save QR code</b> and stick it on a case, a rack or the wall by the stage. It always opens the latest version.</p>
+<h2>Turn a link off</h2>
+<p>Choose <b>Share</b> again, then <b>Turn off link</b>. It stops working for everyone who has it. Owners and admins can do this.</p>
+<p class="tip"><b>Rather send a file?</b> Choose <b>Export</b> for a PDF or spreadsheet. From a service you can export the whole thing as one file.</p>
+<footer><h2>Read next</h2><ul><li><a href="#the-service-day-view">The service day view</a></li><li><a href="#copying-the-briefing">Copying the briefing</a></li><li><a href="#inviting-your-team">Inviting your team</a></li></ul><p>Still stuck? Email <a href="mailto:hello@patchflow.io">hello@patchflow.io</a> and a person will help.</p></footer>
+</article>
+
+<article class="guide" id="importing-a-patch-sheet" data-section="audio" aria-labelledby="importing-a-patch-sheet-title">
+<nav class="crumbs" aria-label="Where you are"><a href="#top">Help</a><a href="#audio">Audio</a></nav>
+<h1 id="importing-a-patch-sheet-title" tabindex="-1">Importing a patch sheet</h1>
+<p class="lede">If your input list already exists somewhere, bring it in. PatchFlow fills in the channels and asks about the ones it isn’t sure of.</p>
+<h2>What it can read</h2>
+<ul>
+<li>Excel and CSV spreadsheets</li>
+<li>PDFs</li>
+<li>Photos of a printed or written sheet</li>
+<li>Scene files (.scn) from a Behringer X32 or Midas M32</li>
+</ul>
+<h2>Bring it in</h2>
+<ol>
+<li>Open <b>Audio</b>. In your normal setup, choose <b>Locked. Edit</b> first.</li>
+<li>Choose <b>More</b>, then <b>Import or compare</b>.</li>
+<li>Drop in the file, or choose it. On a phone you can take a photo.</li>
+<li>Check the channels it asks about. You can skip any you don’t want.</li>
+<li>Choose <b>Add channels</b>. Nothing is saved before that.</li>
+</ol>
+<p>Photos and long PDFs can take up to a minute.</p>
+<h2>Compare with the console</h2>
+<p>If your X32 or M32 inputs are already in PatchFlow, import the scene file again later. PatchFlow shows where the console and your patch don’t agree.</p>
+<h2>If it doesn’t come in cleanly</h2>
+<ul>
+<li>A spreadsheet or CSV reads better than a PDF, and a PDF reads better than a photo.</li>
+<li>Take photos straight on, in good light, with the whole table showing.</li>
+<li>For other consoles, export a channel list as CSV if yours can. Only X32 and M32 scene files are read directly for now.</li>
+</ul>
+<p>Lights have an import of their own. See <a href="#setting-up-your-lighting-patch">Setting up your lighting patch</a>.</p>
+<footer><h2>Read next</h2><ul><li><a href="#setting-up-your-audio-patch">Setting up your audio patch</a></li><li><a href="#patch-checkpoints">Patch checkpoints</a></li></ul><p>Still stuck? Email <a href="mailto:hello@patchflow.io">hello@patchflow.io</a> and a person will help.</p></footer>
+</article>
+
+<article class="guide" id="audio-labels-and-qr-codes" data-section="audio" aria-labelledby="audio-labels-and-qr-codes-title">
+<nav class="crumbs" aria-label="Where you are"><a href="#top">Help</a><a href="#audio">Audio</a></nav>
+<h1 id="audio-labels-and-qr-codes-title" tabindex="-1">Audio labels and QR codes</h1>
+<p class="lede">Print a sticker for each input. Scanning it shows that input’s jack, mic and stand, with no sign-in.</p>
+<ol>
+<li>Open <b>Audio</b> and the <b>Inputs</b> tab.</li>
+<li>To print only some, tick those inputs first or narrow the list. Otherwise you get everything showing.</li>
+<li>Choose <b>Export</b>, then <b>Labels</b>.</li>
+<li>Pick the label size that matches your sheets. Standard is Avery 5160, 30 to a sheet.</li>
+<li>Open the PDF and print it at 100% size. “Fit to page” will throw the labels out of line.</li>
+</ol>
+<h2>Good to know</h2>
+<ul>
+<li>Print one page on plain paper first and hold it up to a label sheet.</li>
+<li>Channel numbers are the ones on screen when you print, so print again if you renumber.</li>
+<li>Anyone who scans a label can see that item’s details, so don’t put anything private in its name.</li>
+<li>Lights have labels too. Open <b>Lighting</b> and choose <b>Export</b>, then <b>Labels</b>.</li>
+</ul>
+<footer><h2>Read next</h2><ul><li><a href="#setting-up-your-audio-patch">Setting up your audio patch</a></li><li><a href="#sharing-a-service-with-your-team">Sharing a service with your team</a></li></ul><p>Still stuck? Email <a href="mailto:hello@patchflow.io">hello@patchflow.io</a> and a person will help.</p></footer>
+</article>
+
+<article class="guide" id="copying-the-briefing" data-section="audio" aria-labelledby="copying-the-briefing-title">
+<nav class="crumbs" aria-label="Where you are"><a href="#top">Help</a><a href="#audio">Audio</a></nav>
+<h1 id="copying-the-briefing-title" tabindex="-1">Copying the briefing</h1>
+<p class="lede">The briefing is a plain list of what’s different in audio for one service, ready to paste into a text or Slack.</p>
+<ol>
+<li>Open the service, then its <b>Audio</b> page.</li>
+<li>Choose <b>More</b>, then <b>Copy briefing</b>.</li>
+<li>Paste it wherever your team talks.</li>
+</ol>
+<h2>What it looks like</h2>
+<pre>Sunday Service — audio changes from the normal setup (3)
+
+~ Ch 9 · Lead vocal — Mic / DI: SM58 → KSM9
++ Ch 24 · Cello (DPA 4099, snake B 6) — added for this service
+− Ch 31 · Choir L — not used this service</pre>
+<p>A tilde (~) means changed, a plus means added, and a minus means not used.</p>
+<p>It covers audio only, and lists what’s different when you copy it. For everything on a service, <a href="#sharing-a-service-with-your-team">send a link</a>, which stays up to date.</p>
+<p class="tip"><b>Nothing copied?</b> Some browsers block copying. Allow clipboard access for app.patchflow.io and try again.</p>
+<footer><h2>Read next</h2><ul><li><a href="#understanding-change-tracking">Understanding change tracking</a></li><li><a href="#sharing-a-service-with-your-team">Sharing a service with your team</a></li></ul><p>Still stuck? Email <a href="mailto:hello@patchflow.io">hello@patchflow.io</a> and a person will help.</p></footer>
+</article>
+
+<article class="guide" id="setting-up-your-lighting-patch" data-section="lighting" aria-labelledby="setting-up-your-lighting-patch-title">
+<nav class="crumbs" aria-label="Where you are"><a href="#top">Help</a><a href="#lighting">Lighting</a></nav>
+<h1 id="setting-up-your-lighting-patch-title" tabindex="-1">Setting up your lighting patch</h1>
+<p class="lede">The Lighting page keeps every fixture with its address, mode and where it hangs, and warns you when two of them overlap.</p>
+<h2>Bring in the patch you have</h2>
+<ol>
+<li>Open <b>Lighting</b> and choose <b>More</b>, then <b>Import a patch sheet</b>. If the page is locked, choose <b>Locked. Edit</b> first.</li>
+<li>Choose an MVR, CSV or PDF file. MVR comes out of grandMA3, Vectorworks and Capture.</li>
+<li>Look over the fixtures, then save. Lights you already have are updated, not added twice.</li>
+</ol>
+<h2>Add fixtures by hand</h2>
+<ol>
+<li>On the <b>Fixtures</b> tab, choose <b>Add fixtures</b>.</li>
+<li>Say how many, up to 100 of the same light at once.</li>
+<li>Fill in the fixture, its mode and how many channels it uses.</li>
+<li>Type the first address. The rest follow on from it.</li>
+</ol>
+<h2>Typing an address</h2>
+<p>Type <code>2.24</code> for universe 2, address 24. Just <code>24</code> stays in the universe the light is already in.</p>
+<h2>Universes and nodes</h2>
+<dl>
+<dt>Universes</dt><dd>A map of all 512 addresses in each one, with what’s using them and what’s free. Drag a light to move it.</dd>
+<dt>Nodes</dt><dd>The splitters and boxes between the console and the lights. Add them and you can trace any light back to the port it’s plugged into.</dd>
+</dl>
+<h2>Fix a conflict</h2>
+<p>If two different lights share an address, or one runs past 512, a red chip shows under the page title. Click it to see which lights, and open each one from there. Identical lights on the same address are fine. PatchFlow lists them as a shared address, since they move together.</p>
+<footer><h2>Read next</h2><ul><li><a href="#the-lighting-plot">The lighting plot</a></li><li><a href="#understanding-change-tracking">Understanding change tracking</a></li></ul><p>Still stuck? Email <a href="mailto:hello@patchflow.io">hello@patchflow.io</a> and a person will help.</p></footer>
+</article>
+
+<article class="guide" id="the-lighting-plot" data-section="lighting" aria-labelledby="the-lighting-plot-title">
+<nav class="crumbs" aria-label="Where you are"><a href="#top">Help</a><a href="#lighting">Lighting</a></nav>
+<h1 id="the-lighting-plot-title" tabindex="-1">The lighting plot</h1>
+<p class="lede">The plot shows where each light hangs. Every block has the light’s number, name and address.</p>
+<img class="shot" src="/img/lighting.webp" alt="The Plot tab on the Lighting page" width="1920" height="1200" loading="lazy">
+<h2>Place your lights</h2>
+<ol>
+<li>On a computer, open <b>Lighting</b> and the <b>Plot</b> tab. In your normal setup, choose <b>Locked. Edit</b> first.</li>
+<li>Drag a light in from <b>Not on the plot yet</b>. Or choose <b>Place by where they hang</b> to put them all on at once, then tidy up.</li>
+<li>Drag them where you want them. It saves as you go.</li>
+</ol>
+<p>Placing by where they hang works best when each fixture has <b>Hangs on</b> filled in, like “Front truss”.</p>
+<h2>Line them up</h2>
+<ul>
+<li>Drag a box around several lights, or hold Shift and click each one.</li>
+<li>Use the buttons at the bottom to line them up in a row or column, or space them evenly.</li>
+<li>Choose <b>Edit together</b> to change the same thing on all of them.</li>
+<li>Made a mess? Undo is at the bottom too.</li>
+</ul>
+<h2>Read it</h2>
+<ul>
+<li>Colors show the kind of light. Choose <b>Key</b> to see what each means.</li>
+<li>Click a light to open everything about it.</li>
+<li>Scroll to zoom. On a phone, pinch to zoom and drag to move around. Arranging is done on a computer.</li>
+</ul>
+<p>To print it, use the PDF button at the bottom of the plot, or <b>Export</b> at the top of the page.</p>
+<footer><h2>Read next</h2><ul><li><a href="#setting-up-your-lighting-patch">Setting up your lighting patch</a></li></ul><p>Still stuck? Email <a href="mailto:hello@patchflow.io">hello@patchflow.io</a> and a person will help.</p></footer>
+</article>
+
+<article class="guide" id="setting-up-your-stage-layout" data-section="stage" aria-labelledby="setting-up-your-stage-layout-title">
+<nav class="crumbs" aria-label="Where you are"><a href="#top">Help</a><a href="#stage">Stage</a></nav>
+<h1 id="setting-up-your-stage-layout-title" tabindex="-1">Setting up your stage layout</h1>
+<p class="lede">The Stage page shows people where they go. PatchFlow can place everyone from your audio patch, and you drag them to where they really stand.</p>
+<img class="shot" src="/img/stage.webp" alt="The Plot tab on the Stage page" width="1920" height="1200" loading="lazy">
+<h2>Set the stage</h2>
+<ol>
+<li>Open <b>Stage</b> and choose <b>Set the stage</b>.</li>
+<li>Pick the shape closest to yours and give its size. You can also draw your own, or trace a picture of the floor plan.</li>
+<li>If you have inputs in Audio, PatchFlow puts them on the stage for you.</li>
+<li>Drag anyone to where they really stand. The audience is at the bottom.</li>
+</ol>
+<h2>Add more</h2>
+<p>Choose <b>Add to stage</b> for risers, stairs, stage boxes, racks, monitors and anyone else from your patch. If the page is locked, choose <b>Locked. Edit</b> first.</p>
+<h2>Choose what shows</h2>
+<p>The <b>Show</b> menu turns on mics and ears, cables, channels and jacks, measurements, and true sizes. The stage’s shape and size are in there too.</p>
+<h2>Moving things</h2>
+<ul>
+<li>Arrow keys nudge whatever is picked. Hold Shift to move it further.</li>
+<li>Press Ctrl+Z, or Cmd+Z on a Mac, to undo.</li>
+<li>In a service, moving someone only changes that service.</li>
+</ul>
+<h2>Hand it out</h2>
+<p>Choose <b>Export</b> for the stage plot, where to tape everything, who gets what, or a list of what to set out.</p>
+<footer><h2>Read next</h2><ul><li><a href="#connecting-stage-positions-to-your-patch">Connecting stage positions to your patch</a></li><li><a href="#setting-up-your-audio-patch">Setting up your audio patch</a></li></ul><p>Still stuck? Email <a href="mailto:hello@patchflow.io">hello@patchflow.io</a> and a person will help.</p></footer>
+</article>
+
+<article class="guide" id="connecting-stage-positions-to-your-patch" data-section="stage" aria-labelledby="connecting-stage-positions-to-your-patch-title">
+<nav class="crumbs" aria-label="Where you are"><a href="#top">Help</a><a href="#stage">Stage</a></nav>
+<h1 id="connecting-stage-positions-to-your-patch-title" tabindex="-1">Connecting stage positions to your patch</h1>
+<p class="lede">Once a spot on the stage knows which inputs belong to it, PatchFlow can show its mic, its jack and the cable it needs.</p>
+<p>If PatchFlow placed everyone for you, this is already done. You only need these steps for spots you added yourself, or to change one.</p>
+<h2>Link a spot to its inputs</h2>
+<ol>
+<li>Open <b>Stage</b> and click the person or instrument. If the page is locked, choose <b>Locked. Edit</b> first.</li>
+<li>Under <b>Inputs at this spot</b>, pick the inputs. One spot can have several, like a drum kit.</li>
+<li>Under <b>What they hear</b>, pick their monitor mix.</li>
+<li>Type a name under <b>Who’s here</b> if you want one on the plot.</li>
+</ol>
+<h2>See the cables</h2>
+<ul>
+<li>Open the <b>Show</b> menu and turn on <b>Cables</b>. Click something to follow its cable. Lengths are worked out from the plot.</li>
+<li>Turn on <b>Channels and jacks</b> to see the numbers.</li>
+<li>If a cable runs to a stage box that isn’t on the plot, PatchFlow offers to add it.</li>
+</ul>
+<h2>For whoever’s setting up</h2>
+<dl>
+<dt>Who gets what</dt><dd>Each person’s mic, stand, jack and cable. Group it by position or by stage box.</dd>
+<dt>What to set out</dt><dd>Every mic, stand and cable, added up, with boxes to tick.</dd>
+</dl>
+<p class="tip"><b>Changing the jack itself?</b> Do that on the Audio page. Stage follows what Audio says, so the two always agree.</p>
+<footer><h2>Read next</h2><ul><li><a href="#setting-up-your-stage-layout">Setting up your stage layout</a></li><li><a href="#setting-up-your-audio-patch">Setting up your audio patch</a></li></ul><p>Still stuck? Email <a href="mailto:hello@patchflow.io">hello@patchflow.io</a> and a person will help.</p></footer>
+</article>
+
+<article class="guide" id="the-network-reference-page" data-section="network" aria-labelledby="the-network-reference-page-title">
+<nav class="crumbs" aria-label="Where you are"><a href="#top">Help</a><a href="#network">Network</a></nav>
+<h1 id="the-network-reference-page-title" tabindex="-1">The network reference page</h1>
+<p class="lede">Network is one list of everything in the room with an address, from consoles and cameras to switches and the booth computer.</p>
+<p>You don’t enter gear twice. Whatever is in Audio, Lighting or Video shows up here by itself, and an address you type here is saved with that gear.</p>
+<img class="shot" src="/img/network.webp" alt="The Devices tab on the Network page" width="1920" height="1200" loading="lazy">
+<h2>Devices</h2>
+<p>Each device shows its address, kind, location and whether it’s static or DHCP. Use <b>View</b> to group by network, and <b>Columns</b> to choose what the table shows. Click a device for the rest, like its hostname, gateway and VLAN.</p>
+<h2>Addresses</h2>
+<p>This tab shows each network with what’s used and what’s free. Click a free one to put something on it. PatchFlow works out the networks from your addresses. If nobody entered a subnet, it assumes one and says so.</p>
+<h2>What it catches</h2>
+<ul>
+<li>Two devices on the same address show as a conflict in red.</li>
+<li><b>Without an address</b> lists gear that normally has one and doesn’t yet.</li>
+</ul>
+<p>PatchFlow keeps the list for you. It doesn’t scan your network or change settings on the gear.</p>
+<h2>Print it</h2>
+<p>Choose <b>Export</b> for a sheet to keep in the rack.</p>
+<footer><h2>Read next</h2><ul><li><a href="#adding-devices-to-your-network">Adding devices to your network</a></li></ul><p>Still stuck? Email <a href="mailto:hello@patchflow.io">hello@patchflow.io</a> and a person will help.</p></footer>
+</article>
+
+<article class="guide" id="adding-devices-to-your-network" data-section="network" aria-labelledby="adding-devices-to-your-network-title">
+<nav class="crumbs" aria-label="Where you are"><a href="#top">Help</a><a href="#network">Network</a></nav>
+<h1 id="adding-devices-to-your-network-title" tabindex="-1">Adding devices to your network</h1>
+<p class="lede">Most of what’s on your network is already in PatchFlow and only needs its address. Anything else, like a switch or a computer, you add here.</p>
+<ol>
+<li>Open <b>Network</b>. If it’s locked, choose <b>Locked. Edit</b> first.</li>
+<li>Choose <b>Add device</b>.</li>
+<li>Type a model or a name, like “ULXD4Q” or “booth Mac”.</li>
+<li>If it’s listed under <b>Already in PatchFlow</b>, pick it and give it an address. If not, pick the model, or what kind of thing it is.</li>
+<li>Fill in its name and where it lives, and its address. Then choose <b>Add device</b>.</li>
+</ol>
+<h2>Shortcuts for addresses</h2>
+<ul>
+<li>PatchFlow suggests the next free address. Choose it to use it.</li>
+<li>Type just the last number, like 45, and it fills in the rest from that network.</li>
+<li>Subnet, gateway and VLAN are filled in from the other devices on that network when they’re known.</li>
+<li>If a device gets its address by itself, choose <b>DHCP</b>.</li>
+</ul>
+<h2>Switches</h2>
+<p>Say how many ports a switch has and you can record what’s plugged into each one. If it has no address, choose <b>None, unmanaged</b>.</p>
+<p>A new console, camera or lighting node goes on its own page as well, so you’ll find it in Audio, Video or Lighting too.</p>
+<footer><h2>Read next</h2><ul><li><a href="#the-network-reference-page">The network reference page</a></li></ul><p>Still stuck? Email <a href="mailto:hello@patchflow.io">hello@patchflow.io</a> and a person will help.</p></footer>
+</article>
+
+<article class="guide" id="reporting-equipment-issues" data-section="equipment" aria-labelledby="reporting-equipment-issues-title">
+<nav class="crumbs" aria-label="Where you are"><a href="#top">Help</a><a href="#equipment">Equipment</a></nav>
+<h1 id="reporting-equipment-issues-title" tabindex="-1">Reporting equipment issues</h1>
+<p class="lede">When something breaks, report it so the next person knows before they plug it in.</p>
+<ol>
+<li>Open a service and choose <b>More</b>, then <b>Report a problem</b>. In the day view, it’s at the bottom of the page.</li>
+<li>Type what’s broken, like “Camera 2” or “channel 14”, and pick it from the list. If PatchFlow doesn’t have it, what you typed is fine.</li>
+<li>Say what’s wrong with it.</li>
+<li>If there’s a way around it, add that too, like “Use input 4 instead”.</li>
+<li>Say how bad it is: good to know, needs fixing, or can’t run without it.</li>
+</ol>
+<h2>Who sees it</h2>
+<p>Your team gets a notification. The problem belongs to the room, so it shows under <b>To look at</b> on every service there, worst first, until somebody fixes it.</p>
+<h2>Mark it fixed</h2>
+<p>An owner or admin chooses <b>Mark fixed</b> beside it, on the service or in the day view.</p>
+<p>Viewers can see problems, but can’t report them. They’ll need to be an engineer for that.</p>
+<footer><h2>Read next</h2><ul><li><a href="#the-service-day-view">The service day view</a></li><li><a href="#equipment-photos">Equipment photos</a></li></ul><p>Still stuck? Email <a href="mailto:hello@patchflow.io">hello@patchflow.io</a> and a person will help.</p></footer>
+</article>
+
+<article class="guide" id="patch-checkpoints" data-section="equipment" aria-labelledby="patch-checkpoints-title">
+<nav class="crumbs" aria-label="Where you are"><a href="#top">Help</a><a href="#equipment">Equipment</a></nav>
+<h1 id="patch-checkpoints-title" tabindex="-1">Patch checkpoints</h1>
+<p class="lede">A checkpoint is a saved copy of your normal setup. Save one before a big change, and you can go back to it.</p>
+<h2>Save one</h2>
+<ol>
+<li>Open <b>Audio</b>, <b>Lighting</b> or <b>Video</b> in your normal setup, not in a service.</li>
+<li>Choose <b>More</b>, <b>Manage normal setup</b>, then <b>Checkpoints</b>.</li>
+<li>Choose <b>Save new checkpoint</b>, and give it a name you’ll recognize, like “Before Easter”.</li>
+</ol>
+<p>Each page has its own checkpoints, so save one on every page you’re about to change.</p>
+<h2>Go back to one</h2>
+<ol>
+<li>Open <b>Checkpoints</b> on the same page.</li>
+<li>Find the one you want and restore it. Owners and admins can do this.</li>
+</ol>
+<p class="tip"><b>Restoring can’t be undone.</b> It replaces what’s there now, and anything added since that checkpoint is removed. If you might want today’s version back, save a checkpoint of it first.</p>
+<h2>When you don’t need one</h2>
+<p>Changes inside a service never touch the normal setup, so there’s nothing to go back to. See <a href="#understanding-change-tracking">Understanding change tracking</a>.</p>
+<footer><h2>Read next</h2><ul><li><a href="#understanding-change-tracking">Understanding change tracking</a></li><li><a href="#importing-a-patch-sheet">Importing a patch sheet</a></li></ul><p>Still stuck? Email <a href="mailto:hello@patchflow.io">hello@patchflow.io</a> and a person will help.</p></footer>
+</article>
+
+<article class="guide" id="equipment-photos" data-section="equipment" aria-labelledby="equipment-photos-title">
+<nav class="crumbs" aria-label="Where you are"><a href="#top">Help</a><a href="#equipment">Equipment</a></nav>
+<h1 id="equipment-photos-title" tabindex="-1">Equipment photos</h1>
+<p class="lede">Add a photo so whoever’s setting up knows exactly which thing you mean, or how it should look when it’s right.</p>
+<h2>Where photos go</h2>
+<ul>
+<li>An input on the <b>Audio</b> page</li>
+<li>A light on the <b>Lighting</b> page</li>
+<li>A source on the <b>Video</b> page, like a camera or a computer</li>
+</ul>
+<h2>Add one</h2>
+<ol>
+<li>Open the page in your normal setup and choose <b>Locked. Edit</b>.</li>
+<li>Click the input, light or source to open it.</li>
+<li>Find <b>Photo</b> near the bottom and click the empty square.</li>
+<li>Choose a picture. On a phone you can take one.</li>
+</ol>
+<p>Use a JPG, PNG or WebP under 10 MB. Click the photo again to replace it.</p>
+<p>If someone <a href="#reporting-equipment-issues">reports a problem</a> with that item, its photo shows beside the report.</p>
+<footer><h2>Read next</h2><ul><li><a href="#reporting-equipment-issues">Reporting equipment issues</a></li><li><a href="#audio-labels-and-qr-codes">Audio labels and QR codes</a></li></ul><p>Still stuck? Email <a href="mailto:hello@patchflow.io">hello@patchflow.io</a> and a person will help.</p></footer>
+</article>
+
+<article class="guide" id="changing-your-workspace-type" data-section="account" aria-labelledby="changing-your-workspace-type-title">
+<nav class="crumbs" aria-label="Where you are"><a href="#top">Help</a><a href="#account">Account and settings</a></nav>
+<h1 id="changing-your-workspace-type-title" tabindex="-1">Changing your workspace type</h1>
+<p class="lede">The workspace type decides the words PatchFlow uses. A church sees “services” and “rooms”. A tour sees “shows” and “venues”.</p>
+<ol>
+<li>Open the menu under your name and choose <b>Settings</b>.</li>
+<li>Choose <b>Organization</b>.</li>
+<li>Under <b>Workspace type</b>, pick the one that fits.</li>
+<li>Choose <b>Save changes</b>.</li>
+</ol>
+<p>Only the owner can change it. Your patches, services and team stay exactly as they are.</p>
+<h2>What each one says</h2>
+<div class="table"><table>
+<thead><tr><th scope="col">Type</th><th scope="col">Each date is a</th><th scope="col">It happens in a</th><th scope="col">You start from your</th></tr></thead>
+<tbody>
+<tr><th scope="row">Church</th><td>Service</td><td>Room</td><td>Normal setup</td></tr>
+<tr><th scope="row">Band</th><td>Show</td><td>Venue</td><td>Standard setup</td></tr>
+<tr><th scope="row">Touring</th><td>Show</td><td>Venue</td><td>Tour baseline</td></tr>
+<tr><th scope="row">Venue</th><td>Show</td><td>Room</td><td>House setup</td></tr>
+<tr><th scope="row">Production company</th><td>Event</td><td>Venue</td><td>Standard setup</td></tr>
+<tr><th scope="row">Corporate or other</th><td>Event</td><td>Location</td><td>Baseline</td></tr>
+</tbody></table></div>
+<footer><h2>Read next</h2><ul><li><a href="#getting-started-with-patchflow">Getting started with PatchFlow</a></li><li><a href="#managing-your-team">Managing your team</a></li></ul><p>Still stuck? Email <a href="mailto:hello@patchflow.io">hello@patchflow.io</a> and a person will help.</p></footer>
+</article>
+
+<article class="guide" id="managing-your-team" data-section="account" aria-labelledby="managing-your-team-title">
+<nav class="crumbs" aria-label="Where you are"><a href="#top">Help</a><a href="#account">Account and settings</a></nav>
+<h1 id="managing-your-team-title" tabindex="-1">Managing your team</h1>
+<p class="lede">Owners and admins manage everyone from one list. Open the menu under your name and choose <b>Team</b>.</p>
+<h2>Add someone</h2>
+<p>Type their email, pick a role and choose <b>Invite</b>. There’s more in <a href="#inviting-your-team">Inviting your team</a>.</p>
+<h2>Change a role</h2>
+<p>Pick a new role from the menu beside their name. It saves right away. <a href="#understanding-roles">See what each role can do</a>.</p>
+<h2>Remove someone</h2>
+<p>Choose <b>Remove</b> beside their name. They lose access to this workspace. What they made stays.</p>
+<h2>Invitations nobody answered</h2>
+<p>People who haven’t joined yet show as <b>Pending</b>. Choose <b>Resend</b> to send a new link, or <b>Cancel</b> to take the invitation back.</p>
+<h2>The owner</h2>
+<p>The owner can’t be removed or given another role from this list. If your workspace needs a new owner, <a href="mailto:hello@patchflow.io">email us</a>.</p>
+<p class="tip"><b>Before somebody leaves,</b> check the links they shared. Links keep working after a person is removed, until they run out or an owner or admin turns them off.</p>
+<footer><h2>Read next</h2><ul><li><a href="#inviting-your-team">Inviting your team</a></li><li><a href="#understanding-roles">Understanding roles</a></li></ul><p>Still stuck? Email <a href="mailto:hello@patchflow.io">hello@patchflow.io</a> and a person will help.</p></footer>
+</article>
+</div>
+
 <footer class="end wrap"><a class="logo" href="/"><img src="/patchflow.svg" alt="PatchFlow" width="122" height="22" loading="lazy"></a><a href="/help">Help</a><a href="mailto:hello@patchflow.io">hello@patchflow.io</a><a href="https://app.patchflow.io/privacy">Privacy</a><a href="https://app.patchflow.io/terms">Terms</a><a href="/#login">Log in</a></footer>
 
 <script>
@@ -270,11 +841,16 @@ const searchTerm = document.getElementById('search-term')
 const articles = document.querySelectorAll('.help-article')
 const sections = document.querySelectorAll('.help-section')
 
-// Each article's searchable text: title, tags, extra keywords, and visible copy.
+const guideFor = hash => {
+  const found = hash ? document.getElementById(hash.slice(1)) : null
+  return found?.classList.contains('guide') ? found : null
+}
+
+// Each block's searchable text: title, tags, extra keywords, and its whole article.
 const haystacks = new Map()
 articles.forEach(article => {
   const d = article.dataset
-  haystacks.set(article, [d.title, d.tags, d.content, article.textContent]
+  haystacks.set(article, [d.title, d.tags, d.content, article.textContent, guideFor(article.hash)?.textContent]
     .join(' ').toLowerCase())
 })
 
@@ -311,6 +887,33 @@ searchInput.addEventListener('input', function() {
   noResults.hidden = visibleCount > 0
   searchTerm.textContent = searchInput.value.trim()
 })
+
+// Opening an article starts at its top. Going back returns to the block you left.
+const pageTitle = document.title
+let listAt = 0
+let reading = guideFor(location.hash)
+function opened(event) {
+  const guide = guideFor(location.hash)
+  document.title = guide ? `${guide.querySelector('h1').textContent}, PatchFlow help` : pageTitle
+  if (guide) {
+    scrollTo({ top: 0, behavior: 'instant' })
+    if (event) guide.querySelector('h1').focus({ preventScroll: true })
+  } else if (reading && !location.hash) scrollTo({ top: listAt, behavior: 'instant' })
+  reading = guide
+}
+document.addEventListener('click', event => {
+  const link = event.target.closest('a[href^="#"]')
+  if (!link) return
+  if (link.classList.contains('help-article')) listAt = scrollY
+  // A section might be hidden by a search, so show everything before going to it.
+  const section = document.getElementById(link.hash.slice(1))
+  if (section?.classList.contains('help-section') && searchInput.value) {
+    searchInput.value = ''
+    searchInput.dispatchEvent(new Event('input'))
+  }
+})
+addEventListener('hashchange', opened)
+opened()
 
 clearBtn.addEventListener('click', function() {
   searchInput.value = ''
